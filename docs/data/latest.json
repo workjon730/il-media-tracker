@@ -1,64 +1,67 @@
 {
- "generated": "2026-11-29T20:42:33.639783+03:00",
+ "generated": "2026-11-30T03:00:15.514866+03:00",
  "last_24h_total": 559,
  "per_target": {
-  "איראן": 394,
-  "בינה מלאכותית": 165
+  "איראן": 392,
+  "בינה מלאכותית": 167
  },
  "per_source": {
-  "YNET": 55,
-  "מעריב": 44,
+  "YNET": 50,
+  "מעריב": 39,
   "הארץ": 37,
-  "מקור ראשון": 26,
-  "גלובס": 24,
-  "כאן 11": 23,
-  "זמן ישראל": 20,
-  "mako": 20,
-  "סרוגים": 18,
-  "היום": 18,
-  "TheMarker": 17,
-  "N12": 16,
-  "כיכר השבת": 16,
-  "INSS": 15,
-  "تسنیم": 14,
-  "ביזפורטל": 14,
-  "פאנדר": 14,
-  "Tasnim": 13,
+  "mako": 23,
+  "גלובס": 22,
+  "מקור ראשון": 22,
+  "כאן 11": 22,
+  "זמן ישראל": 21,
+  "N12": 20,
+  "סרוגים": 20,
+  "כיכר השבת": 17,
+  "TheMarker": 16,
+  "היום": 16,
+  "Tasnim": 15,
+  "Vietnam.vn": 14,
+  "INSS": 13,
+  "ביזפורטל": 13,
+  "כלכליסט": 12,
   "הידברות": 12,
-  "JDN": 11,
-  "כלכליסט": 11,
-  "ערוץ 7": 10,
-  "אתר החדשות דבר": 10,
-  "GOV.IL": 10,
-  "Vietnam.vn": 10,
+  "C14": 11,
+  "JDN": 10,
+  "تسنیم": 10,
+  "פאנדר": 10,
+  "ערוץ 7": 9,
   "וואלה": 8,
-  "Hayadan": 7,
-  "C14": 7,
-  "בחדרי חרדים": 6,
-  "המחדש": 5,
-  "Google News (כל האתרים)": 5,
-  "ynet": 4,
-  "רשת 13": 4,
+  "אתר החדשות דבר": 8,
+  "GOV.IL": 8,
+  "בחדרי חרדים": 8,
+  "המחדש": 7,
+  "Google News (כל האתרים)": 6,
+  "Hayadan": 6,
+  "אנשים ומחשבים": 6,
+  "רשת 13": 5,
+  "אפוק": 5,
   "אמס": 4,
-  "Techtime": 4,
-  "המכון הישראלי לדמוקרטיה": 4,
-  "את\"צ": 4,
+  "ynet": 4,
+  "جريدة القدس": 3,
+  "Techtime": 3,
   "OrcaRouter": 3,
-  "מרכז העניינים": 3,
-  "אפוק": 3,
-  "אנשים ומחשבים": 3,
-  "جريدة القدس": 2,
-  "PassportNews": 1,
-  "חדשות חיפה": 1,
-  "Israel Defense": 1,
-  "HWzone": 1,
-  "The Verifier": 1
+  "המכון הישראלי לדמוקרטיה": 3,
+  "את\"צ": 3,
+  "מרכז העניינים": 2,
+  "PassportNews": 2,
+  "חדשות חיפה": 2,
+  "Israel Defense": 2,
+  "HWzone": 2,
+  "The Verifier": 2,
+  "Jablíčkář.cz": 1,
+  "Microsoft": 1,
+  "The European Times": 1
  },
  "per_lean": {
-  "אחר": 185,
-  "שמאל": 184,
-  "ימין": 104,
-  "מרכז": 86
+  "אחר": 188,
+  "שמאל": 185,
+  "ימין": 109,
+  "מרכז": 77
  },
  "leads": [
   {
@@ -78,6 +81,24 @@
    "link": "https://www.haaretz.co.il/news/politi/2026-11-29/ty-article/.premium/000001a2-23f8-ded0-a5b6-f7f84e140000",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "10f8a2a4598582af",
+   "ts": "2026-11-30T03:00:07.177166+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "נתניהו ממשיך להאיץ באיזנקוט לתמוך בתקיפה מיידית באיראן במערכת הביטחון סבורים: אין דחיפות מבצעית | זו עמדת גוש השינוי לתקיפה",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-a2619bc6d7822a1027.htm",
+   "prominence": 5,
+   "rank": 5
   },
   {
    "id": "b371398ec2435101",
@@ -1016,6 +1037,24 @@
    "link": "https://www.mako.co.il/news-military/2026_q3/Article-1ca5cab9314d0a1026.htm",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "10f8a2a4598582af",
+   "ts": "2026-11-30T03:00:07.177166+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "נתניהו ממשיך להאיץ באיזנקוט לתמוך בתקיפה מיידית באיראן במערכת הביטחון סבורים: אין דחיפות מבצעית | זו עמדת גוש השינוי לתקיפה",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-a2619bc6d7822a1027.htm",
+   "prominence": 5,
+   "rank": 5
   },
   {
    "id": "628a5b16ad88c7ec",
@@ -3502,6 +3541,42 @@
    "rank": 9
   },
   {
+   "id": "6f7c55f8fdad0ed4",
+   "ts": "2026-11-30T03:00:07.177166+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "באיראן קוראים להרחיב את מעגל האש: \"עקב אכילס של ארה\"ב\"",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-bd132f3c7b622a1027.htm",
+   "prominence": 1,
+   "rank": 11
+  },
+  {
+   "id": "dc4c7d373fbf3823",
+   "ts": "2026-11-30T03:00:07.177166+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "מסר לאיראן: הטיל המתקדם של ארה\"ב עכשיו מבצעי",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-e3fa858ba6622a1026.htm",
+   "prominence": 1,
+   "rank": 12
+  },
+  {
    "id": "6bb078db87fbe8f9",
    "ts": "2026-11-28T21:51:38.578064+03:00",
    "source": "n12",
@@ -5444,60 +5519,6 @@
    "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-d2ddd23250061a1027.htm",
    "prominence": 1,
    "rank": 12
-  },
-  {
-   "id": "a6138b6716cb0697",
-   "ts": "2026-10-21T23:04:38.701133+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "לפני 5 דקות תיעוד מאיראן: עמוד עשן מעל סיריק אחרי הפיצוצים המסתוריים",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-debbd23250061a1027.htm",
-   "prominence": 1,
-   "rank": 13
-  },
-  {
-   "id": "4975003a610c30dc",
-   "ts": "2026-10-21T07:33:39.147397+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "מיליארדים על הפרק, איראן בולמת את הדיווחים על התקדמות 20:04 אסף רוזנצוייג, ספיר ליפקין",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-c0c1bb8309951a1026.htm",
-   "prominence": 1,
-   "rank": 13
-  },
-  {
-   "id": "4975003a610c30dc",
-   "ts": "2026-10-21T02:48:07.066645+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "מיליארדים על הפרק, איראן בולמת את הדיווחים על התקדמות 20:04 אסף רוזנצוייג, ספיר ליפקין",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-c0c1bb8309951a1026.htm",
-   "prominence": 1,
-   "rank": 11
   }
  ]
 }
