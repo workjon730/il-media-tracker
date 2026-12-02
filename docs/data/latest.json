@@ -1,100 +1,65 @@
 {
- "generated": "2026-12-01T13:45:09.647688+03:00",
- "last_24h_total": 264,
+ "generated": "2026-12-02T11:50:51.451323+03:00",
+ "last_24h_total": 267,
  "per_target": {
-  "איראן": 198,
-  "בינה מלאכותית": 66
+  "איראן": 192,
+  "בינה מלאכותית": 75
  },
  "per_source": {
   "מעריב": 21,
-  "YNET": 16,
-  "TheMarker": 15,
-  "סרוגים": 14,
-  "מקור ראשון": 13,
-  "הארץ": 13,
-  "N12": 11,
-  "כיכר השבת": 11,
-  "גלובס": 10,
+  "YNET": 17,
+  "מקור ראשון": 16,
+  "Vietnam.vn": 13,
+  "הארץ": 12,
+  "סרוגים": 12,
+  "כיכר השבת": 12,
+  "TheMarker": 11,
   "כאן 11": 10,
-  "הידברות": 10,
-  "היום": 9,
-  "Tasnim": 9,
-  "זמן ישראל": 8,
-  "Vietnam.vn": 8,
-  "mako": 7,
+  "גלובס": 9,
+  "N12": 8,
+  "ערוץ 7": 8,
+  "היום": 7,
+  "בחדרי חרדים": 7,
+  "הידברות": 7,
+  "C14": 7,
+  "זמן ישראל": 6,
+  "Tasnim": 6,
+  "אמס": 6,
   "כלכליסט": 6,
-  "C14": 6,
+  "mako": 6,
   "ביזפורטל": 6,
-  "המחדש": 5,
-  "אנשים ומחשבים": 5,
-  "בחדרי חרדים": 5,
-  "וואלה": 4,
   "Google News (כל האתרים)": 4,
-  "جريدة القدس": 4,
-  "Israel Defense": 3,
+  "וואלה": 4,
+  "המחדש": 4,
+  "Investing.com": 4,
   "Mako": 3,
-  "ערוץ 7": 3,
+  "JDN": 3,
+  "אנשים ומחשבים": 3,
+  "Israel Defense": 3,
+  "כיפה": 3,
   "INSS": 2,
+  "U.S. Central Command (.mil)": 2,
   "HWzone": 2,
-  "כיפה": 2,
-  "ספונסר": 2,
-  "OrcaRouter": 2,
-  "Investing.com": 2,
-  "חדשות חיפה": 2,
+  "Hayadan": 2,
   "haipo.co.il": 2,
-  "ynet": 1,
+  "ספונסר": 2,
+  "GOV.IL": 2,
+  "جريدة القدس": 2,
+  "חדשות חיפה": 1,
+  "OrcaRouter": 1,
+  "רשת 13": 1,
   "אפוק": 1,
-  "אתר החדשות דבר": 1,
+  "ניוזים": 1,
   "פאנדר": 1,
-  "JDN": 1,
-  "אמס": 1,
-  "U.S. Central Command (.mil)": 1,
-  "Hayadan": 1,
-  "GOV.IL": 1
+  "המכון הישראלי לדמוקרטיה": 1
  },
  "per_lean": {
-  "אחר": 87,
-  "שמאל": 77,
-  "ימין": 60,
-  "מרכז": 40
+  "אחר": 95,
+  "שמאל": 69,
+  "ימין": 66,
+  "מרכז": 37
  },
  "leads": [
-  {
-   "id": "58bcb77a22934e54",
-   "ts": "2026-12-01T00:16:11.950858+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 19,
-   "lean": "left",
-   "title": "בלעדי אחרי הריאיון של טראמפ ל-N12: בכיר אמריקני באזהרה לרה\"מ המסר החד לנתניהו: תקיפה באיראן ללא אישור אמריקני תשים קץ ליחסיו עם טראמפ",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-30c926b559d22a1026.htm",
-   "prominence": 5,
-   "rank": 3
-  },
-  {
-   "id": "a7098985d4ea347a",
-   "ts": "2026-12-01T00:16:11.950858+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 19,
-   "lean": "left",
-   "title": "פרסום ראשון פרסום ראשון העקיצה של איזנקוט לנתניהו בזמן הפגישה על איראן הרמטכ\"ל לשעבר ידע שהסוגיה תעלה, שלף מסמך ופנה לרה\"מ: \"יודע היטב מה עשיתי\"",
-   "link": "https://www.mako.co.il/news-politics/2026_q4/Article-cde945ce9ad22a1026.htm",
-   "prominence": 5,
-   "rank": 5
-  },
   {
    "id": "6acaa05713b62def",
    "ts": "2026-12-01T13:45:03.100343+03:00",
@@ -114,8 +79,8 @@
    "rank": 5
   },
   {
-   "id": "90a33efc66db480b",
-   "ts": "2026-12-01T00:16:11.950858+03:00",
+   "id": "9e7178a34797b8d5",
+   "ts": "2026-12-02T11:50:45.587434+03:00",
    "source": "n12",
    "source_display": "N12",
    "sub_source": "",
@@ -124,16 +89,16 @@
    "groups": [
     "איראן"
    ],
-   "score": 17,
+   "score": 19,
    "lean": "left",
-   "title": "סערה באוסטרליה: מזימת הטרור של איראן נחשפה \"קיץ של אנטישמיות\": התחקיר המטלטל על רצף הפיגועים",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-8449a43bd3c22a1027.htm",
-   "prominence": 3,
-   "rank": 6
+   "title": "אחרי טבח חנוכה באוסטרליה: האזהרה של המל\"ל לישראלים שורת הנחיות לקראת חגיגות בעולם: \"איום הטרור מלובה על רקע המתיחות עם איראן\"",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-b2c9647d6c532a1026.htm",
+   "prominence": 5,
+   "rank": 3
   },
   {
-   "id": "ae59d77900d5a235",
-   "ts": "2026-12-01T00:16:11.950858+03:00",
+   "id": "48bf47c75c386585",
+   "ts": "2026-12-02T11:50:45.587434+03:00",
    "source": "n12",
    "source_display": "N12",
    "sub_source": "",
@@ -142,12 +107,12 @@
    "groups": [
     "איראן"
    ],
-   "score": 17,
+   "score": 19,
    "lean": "left",
-   "title": "בלעדי איראן על סף פיצוץ: \"הזעם גובר, העם יחזור לרחובות\"",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-d10dd827fab22a1027.htm",
-   "prominence": 3,
-   "rank": 9
+   "title": "דיווח: רוסיה מסייעת לאיראן לפתח טילים שיפגעו בארה\"ב הסיוע החריג בזמן המלחמה - והמודיעין שהועבר לטראמפ",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-1f68a914ab532a1026.htm",
+   "prominence": 5,
+   "rank": 4
   }
  ],
  "items": [
@@ -960,6 +925,42 @@
    "link": "https://www.mako.co.il/news-military/2026_q3/Article-e9c87d19263f0a1027.htm",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "9e7178a34797b8d5",
+   "ts": "2026-12-02T11:50:45.587434+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "אחרי טבח חנוכה באוסטרליה: האזהרה של המל\"ל לישראלים שורת הנחיות לקראת חגיגות בעולם: \"איום הטרור מלובה על רקע המתיחות עם איראן\"",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-b2c9647d6c532a1026.htm",
+   "prominence": 5,
+   "rank": 3
+  },
+  {
+   "id": "48bf47c75c386585",
+   "ts": "2026-12-02T11:50:45.587434+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "דיווח: רוסיה מסייעת לאיראן לפתח טילים שיפגעו בארה\"ב הסיוע החריג בזמן המלחמה - והמודיעין שהועבר לטראמפ",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-1f68a914ab532a1026.htm",
+   "prominence": 5,
+   "rank": 4
   },
   {
    "id": "58bcb77a22934e54",
@@ -5512,42 +5513,6 @@
    "lean": "left",
    "title": "לפני 38 דקות המתיחות עם איראן: נתניהו שוחח עם רוביו, גורמי ביטחון - \"אם טהראן לא תתעשת, פעולה - תרחיש ריאלי\"",
    "link": "https://www.mako.co.il/news-shorts/2026-m10_w03/shorts-8e81fcda19041a1026.htm",
-   "prominence": 1,
-   "rank": 17
-  },
-  {
-   "id": "72beb676bcb0383b",
-   "ts": "2026-10-15T16:21:03.468931+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "הרצוג התחיל לנאום - הנציגים מאיראן וטורקיה נטשו 11:50 קרן בצלאל, שושי חתוקה",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-09ec8178dbe31a1026.htm",
-   "prominence": 1,
-   "rank": 13
-  },
-  {
-   "id": "d00a64a897322067",
-   "ts": "2026-10-15T16:21:03.468931+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "לפני 7 דקות ארה״ב נערכת למתקפה באיראן: שלושה ימים של אש",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w03/shorts-4a96a9aa5de31a1027.htm",
    "prominence": 1,
    "rank": 17
   }
