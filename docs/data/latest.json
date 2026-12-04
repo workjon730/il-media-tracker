@@ -1,64 +1,65 @@
 {
- "generated": "2026-12-04T19:54:14.952066+03:00",
- "last_24h_total": 278,
+ "generated": "2026-12-05T02:50:07.951754+03:00",
+ "last_24h_total": 421,
  "per_target": {
-  "איראן": 195,
-  "בינה מלאכותית": 83
+  "איראן": 297,
+  "בינה מלאכותית": 124
  },
  "per_source": {
-  "YNET": 27,
-  "מעריב": 18,
-  "מקור ראשון": 18,
-  "C14": 17,
-  "כיכר השבת": 13,
-  "זמן ישראל": 11,
-  "בחדרי חרדים": 10,
-  "כאן 11": 10,
-  "Tasnim": 10,
-  "ערוץ 7": 10,
-  "כלכליסט": 9,
-  "TheMarker": 8,
-  "הארץ": 8,
-  "סרוגים": 8,
-  "JDN": 8,
-  "אמס": 8,
-  "וואלה": 7,
-  "ביזפורטל": 7,
-  "אנשים ומחשבים": 7,
-  "גלובס": 6,
-  "היום": 6,
-  "Hayadan": 5,
-  "جريدة القدس": 4,
+  "YNET": 42,
+  "מעריב": 33,
+  "מקור ראשון": 32,
+  "C14": 24,
+  "כיכר השבת": 18,
+  "בחדרי חרדים": 16,
+  "זמן ישראל": 16,
+  "Tasnim": 16,
+  "כאן 11": 15,
+  "ערוץ 7": 15,
+  "TheMarker": 12,
+  "הארץ": 12,
+  "סרוגים": 12,
+  "כלכליסט": 11,
+  "ביזפורטל": 11,
+  "אנשים ומחשבים": 11,
+  "וואלה": 10,
+  "JDN": 10,
+  "היום": 10,
+  "אמס": 9,
+  "גלובס": 8,
+  "Hayadan": 8,
+  "N12": 5,
+  "הידברות": 5,
+  "mako": 5,
+  "جريدة القدس": 5,
+  "פאנדר": 5,
+  "OrcaRouter": 5,
   "HWzone": 4,
-  "הידברות": 3,
-  "mako": 3,
-  "פאנדר": 3,
-  "OrcaRouter": 3,
-  "N12": 2,
-  "Google News (כל האתרים)": 2,
+  "Google News (כל האתרים)": 3,
+  "אפוק": 3,
+  "Reuters": 3,
+  "Investing.com": 3,
+  "ynet": 2,
+  "חב\"ד אינפו": 2,
   "כיפה": 2,
   "רשת 13": 2,
-  "אפוק": 2,
-  "Reuters": 2,
   "Israel Defense": 2,
-  "Investing.com": 2,
-  "ynet": 1,
+  "PassportNews": 2,
+  "המכון הישראלי לדמוקרטיה": 2,
+  "Vietnam.vn": 2,
+  "GOV.IL": 2,
   "אייס": 1,
-  "חב\"ד אינפו": 1,
   "המחדש": 1,
-  "PassportNews": 1,
   "gov.il": 1,
   "ניוזים": 1,
-  "המכון הישראלי לדמוקרטיה": 1,
-  "Vietnam.vn": 1,
-  "GOV.IL": 1,
-  "News1 מחלקה ראשונה": 1
+  "News1 מחלקה ראשונה": 1,
+  "INSS": 1
  },
  "per_lean": {
-  "אחר": 92,
-  "ימין": 87,
-  "שמאל": 68,
-  "מרכז": 31
+  "אחר": 134,
+  "ימין": 130,
+  "שמאל": 105,
+  "מרכז": 52
  },
  "leads": [
   {
@@ -78,6 +79,24 @@
    "link": "https://www.mako.co.il/news-military/2026_q4/Article-73639d9fdf042a1032.htm",
    "prominence": 5,
    "rank": 2
+  },
+  {
+   "id": "a9ba76e501804ca9",
+   "ts": "2026-12-05T02:50:00.230259+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "ואנס נפגש עם בכירים מהאזור כדי לתאם ערוצי קשר עם איראן סגן הנשיא ביקש לוודא שהמסרים שמועברים לאיראן יהיו אחידים | כל הפרטים",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-6e59365375242a1026.htm",
+   "prominence": 5,
+   "rank": 5
   },
   {
    "id": "71a468179dcf9495",
@@ -908,6 +927,24 @@
    "link": "https://www.mako.co.il/news-military/2026_q3/Article-e9c87d19263f0a1027.htm",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "a9ba76e501804ca9",
+   "ts": "2026-12-05T02:50:00.230259+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "ואנס נפגש עם בכירים מהאזור כדי לתאם ערוצי קשר עם איראן סגן הנשיא ביקש לוודא שהמסרים שמועברים לאיראן יהיו אחידים | כל הפרטים",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-6e59365375242a1026.htm",
+   "prominence": 5,
+   "rank": 5
   },
   {
    "id": "ec73a731ccfeef38",
@@ -3304,6 +3341,42 @@
    "rank": 7
   },
   {
+   "id": "55ec85d915cc0c87",
+   "ts": "2026-12-05T02:50:00.230259+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "תיעוד בצה\"ל בודקים אם החוליה שחוסלה בסוריה נשלחה בידי איראן 18:16 ניצן שפירא, ניר דבורי",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-73639d9fdf042a1032.htm",
+   "prominence": 1,
+   "rank": 17
+  },
+  {
+   "id": "988a81f41e7b861d",
+   "ts": "2026-12-05T02:50:00.230259+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "00:00 באישור הצנזורה: הפגישה ה\"דחופה\" של אינזקוט בנוגע לאיראן עם בכירי מערכת הביטחון - וללא נתניהו",
+   "link": "https://www.mako.co.il/news-shorts/2026-m12_w01/shorts-1511ec3723242a1032.htm",
+   "prominence": 1,
+   "rank": 20
+  },
+  {
    "id": "6acaa05713b62def",
    "ts": "2026-12-01T13:45:03.100343+03:00",
    "source": "haaretz",
@@ -5444,60 +5517,6 @@
    "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-bcc1896963051a1026.htm",
    "prominence": 1,
    "rank": 16
-  },
-  {
-   "id": "5dc51321bcde9bce",
-   "ts": "2026-10-18T23:34:03.674796+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "לפני 16 דקות המשמעות מאחורי תמיכת טראמפ בנתניהו - לקראת תקיפה אפשרית באיראן",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-bcc1896963051a1026.htm",
-   "prominence": 1,
-   "rank": 16
-  },
-  {
-   "id": "d4c0511a55e018ea",
-   "ts": "2026-10-17T07:14:38.049838+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "לפני 13 דקות הימים המתוחים מול איראן - והחשש מתקיפה מקדימה של משמרות המהפכה",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w03/shorts-10a099422b541a1027.htm",
-   "prominence": 1,
-   "rank": 14
-  },
-  {
-   "id": "20b373daa234535e",
-   "ts": "2026-10-17T02:30:10.749824+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "00:03 הימים המתוחים מול איראן - והחשש מתקיפה מקדימה של משמרות המהפכה",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w03/shorts-10a099422b541a1027.htm",
-   "prominence": 1,
-   "rank": 14
   }
  ]
 }
