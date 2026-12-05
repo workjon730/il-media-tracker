@@ -1,61 +1,63 @@
 {
- "generated": "2026-12-05T20:05:22.806800+03:00",
- "last_24h_total": 439,
+ "generated": "2026-12-06T02:10:53.860115+03:00",
+ "last_24h_total": 588,
  "per_target": {
-  "איראן": 305,
-  "בינה מלאכותית": 134
+  "איראן": 400,
+  "בינה מלאכותית": 188
  },
  "per_source": {
-  "YNET": 51,
-  "מעריב": 44,
-  "מקור ראשון": 35,
-  "Tasnim": 18,
-  "כיכר השבת": 18,
-  "בחדרי חרדים": 17,
-  "C14": 17,
-  "כאן 11": 16,
-  "Vietnam.vn": 16,
-  "היום": 15,
-  "זמן ישראל": 15,
-  "וואלה": 14,
-  "TheMarker": 13,
-  "ערוץ 7": 13,
-  "הארץ": 13,
-  "אנשים ומחשבים": 12,
-  "ביזפורטל": 10,
-  "סרוגים": 9,
-  "mako": 8,
-  "גלובס": 7,
-  "N12": 7,
-  "Hayadan": 7,
+  "YNET": 66,
+  "מעריב": 53,
+  "מקור ראשון": 42,
+  "Tasnim": 27,
+  "כיכר השבת": 25,
+  "Vietnam.vn": 24,
+  "בחדרי חרדים": 23,
+  "כאן 11": 23,
+  "וואלה": 22,
+  "זמן ישראל": 22,
+  "היום": 21,
+  "TheMarker": 19,
+  "C14": 19,
+  "ערוץ 7": 17,
+  "הארץ": 17,
+  "אנשים ומחשבים": 16,
+  "ביזפורטל": 15,
+  "גלובס": 13,
+  "סרוגים": 11,
+  "N12": 10,
+  "mako": 9,
+  "Hayadan": 9,
+  "JDN": 7,
+  "כלכליסט": 7,
+  "פאנדר": 7,
   "OrcaRouter": 6,
-  "JDN": 5,
-  "כלכליסט": 5,
-  "פאנדר": 5,
-  "ynet": 4,
-  "אמס": 4,
+  "ynet": 5,
+  "אמס": 5,
+  "Google News (כל האתרים)": 4,
+  "חב\"ד אינפו": 4,
+  "Reuters": 4,
+  "PassportNews": 4,
+  "GOV.IL": 4,
   "Investing.com": 4,
-  "Google News (כל האתרים)": 3,
-  "חב\"ד אינפו": 3,
-  "Reuters": 3,
-  "PassportNews": 3,
-  "GOV.IL": 3,
-  "המכון הישראלי לדמוקרטיה": 3,
-  "جريدة القدس": 3,
+  "המכון הישראלי לדמוקרטיה": 4,
+  "جريدة القدس": 4,
+  "אתר החדשות דבר": 3,
   "הידברות": 2,
-  "אתר החדשות דבר": 2,
+  "המחדש": 2,
+  "HWzone": 2,
+  "Techtime": 2,
   "אפוק": 1,
   "INSS": 1,
   "רשת 13": 1,
-  "המחדש": 1,
-  "HWzone": 1,
-  "Techtime": 1
+  "אייס": 1,
+  "את\"צ": 1
  },
  "per_lean": {
-  "אחר": 130,
-  "שמאל": 127,
-  "ימין": 116,
-  "מרכז": 66
+  "אחר": 179,
+  "שמאל": 172,
+  "ימין": 149,
+  "מרכז": 88
  },
  "leads": [
   {
@@ -111,6 +113,24 @@
    "link": "https://www.haaretz.co.il/news/world/america/2026-12-05/ty-article/.premium/000001a2-436f-d919-afbb-d3efc3220000",
    "prominence": 5,
    "rank": 2
+  },
+  {
+   "id": "9d5b1d1f6ea7e9e5",
+   "ts": "2026-12-06T02:10:47.276704+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "השינוי בעמדת הרמטכ\"ל לגבי התקיפה באיראן למרות הרגישות הפוליטית: זמיר תומך בתקיפה משותפת עם ארה\"ב",
+   "link": "https://www.mako.co.il/news-politics/2026_q4/Article-5243b8c6f6742a1032.htm",
+   "prominence": 5,
+   "rank": 3
   },
   {
    "id": "afd233dcb17a0385",
@@ -959,6 +979,24 @@
    "link": "https://www.mako.co.il/news-military/2026_q3/Article-e9c87d19263f0a1027.htm",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "9d5b1d1f6ea7e9e5",
+   "ts": "2026-12-06T02:10:47.276704+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "השינוי בעמדת הרמטכ\"ל לגבי התקיפה באיראן למרות הרגישות הפוליטית: זמיר תומך בתקיפה משותפת עם ארה\"ב",
+   "link": "https://www.mako.co.il/news-politics/2026_q4/Article-5243b8c6f6742a1032.htm",
+   "prominence": 5,
+   "rank": 3
   },
   {
    "id": "a9ba76e501804ca9",
@@ -3373,6 +3411,24 @@
    "rank": 7
   },
   {
+   "id": "62a4471abafa8e66",
+   "ts": "2026-12-06T02:10:47.276704+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "לפני 6 דקות דיווח ראשוני על תקיפות אמריקאיות באיראן: טראמפ הורה להגיב על הפלת האף-16 של צבא ארה\"ב, שתועדה כך",
+   "link": "https://www.mako.co.il/news-shorts/2026-m12_w02/shorts-ba9b7f59c5842a1026.htm",
+   "prominence": 1,
+   "rank": 12
+  },
+  {
    "id": "9a3f7536ccecb8cc",
    "ts": "2026-12-05T10:30:10.909529+03:00",
    "source": "haaretz",
@@ -5495,42 +5551,6 @@
    "link": "https://www.mako.co.il/news-world/2026_q4/Article-c0c1bb8309951a1026.htm",
    "prominence": 1,
    "rank": 11
-  },
-  {
-   "id": "4975003a610c30dc",
-   "ts": "2026-10-20T23:29:56.524733+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "מיליארדים על הפרק, איראן בולמת את הדיווחים על התקדמות 20:04 אסף רוזנצוייג, ספיר ליפקין",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-c0c1bb8309951a1026.htm",
-   "prominence": 1,
-   "rank": 11
-  },
-  {
-   "id": "db4c70aee38beffb",
-   "ts": "2026-10-20T19:52:34.804820+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "נתניהו: איראן רוצה להשפיע על הבחירות ועשויה לתקוף, היא רוצה שאפסיד",
-   "link": "https://www.haaretz.co.il/news/politics/2026-10-20/ty-article/.premium/000001a1-599e-d9b6-a9b1-79be3e720000",
-   "prominence": 5,
-   "rank": 2
   }
  ]
 }
