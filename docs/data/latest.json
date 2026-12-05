@@ -1,67 +1,86 @@
 {
- "generated": "2026-12-05T02:50:07.951754+03:00",
- "last_24h_total": 421,
+ "generated": "2026-12-05T10:30:16.432214+03:00",
+ "last_24h_total": 566,
  "per_target": {
-  "איראן": 297,
-  "בינה מלאכותית": 124
+  "איראן": 397,
+  "בינה מלאכותית": 169
  },
  "per_source": {
-  "YNET": 42,
-  "מעריב": 33,
-  "מקור ראשון": 32,
-  "C14": 24,
-  "כיכר השבת": 18,
-  "בחדרי חרדים": 16,
-  "זמן ישראל": 16,
-  "Tasnim": 16,
-  "כאן 11": 15,
-  "ערוץ 7": 15,
-  "TheMarker": 12,
-  "הארץ": 12,
-  "סרוגים": 12,
-  "כלכליסט": 11,
-  "ביזפורטל": 11,
-  "אנשים ומחשבים": 11,
-  "וואלה": 10,
-  "JDN": 10,
-  "היום": 10,
-  "אמס": 9,
-  "גלובס": 8,
-  "Hayadan": 8,
-  "N12": 5,
+  "YNET": 59,
+  "מעריב": 47,
+  "מקור ראשון": 43,
+  "C14": 32,
+  "כיכר השבת": 24,
+  "בחדרי חרדים": 21,
+  "זמן ישראל": 21,
+  "כאן 11": 20,
+  "Tasnim": 20,
+  "ערוץ 7": 19,
+  "הארץ": 18,
+  "TheMarker": 16,
+  "סרוגים": 16,
+  "ביזפורטל": 15,
+  "היום": 15,
+  "אנשים ומחשבים": 15,
+  "וואלה": 14,
+  "כלכליסט": 13,
+  "JDN": 11,
+  "גלובס": 10,
+  "אמס": 10,
+  "Hayadan": 10,
+  "Vietnam.vn": 9,
+  "mako": 8,
+  "OrcaRouter": 8,
+  "N12": 7,
+  "جريدة القدس": 6,
+  "פאנדר": 6,
   "הידברות": 5,
-  "mako": 5,
-  "جريدة القدس": 5,
-  "פאנדר": 5,
-  "OrcaRouter": 5,
+  "Google News (כל האתרים)": 4,
+  "Reuters": 4,
   "HWzone": 4,
-  "Google News (כל האתרים)": 3,
+  "Investing.com": 4,
+  "ynet": 3,
+  "חב\"ד אינפו": 3,
+  "רשת 13": 3,
   "אפוק": 3,
-  "Reuters": 3,
-  "Investing.com": 3,
-  "ynet": 2,
-  "חב\"ד אינפו": 2,
+  "PassportNews": 3,
+  "המכון הישראלי לדמוקרטיה": 3,
+  "GOV.IL": 3,
   "כיפה": 2,
-  "רשת 13": 2,
   "Israel Defense": 2,
-  "PassportNews": 2,
-  "המכון הישראלי לדמוקרטיה": 2,
-  "Vietnam.vn": 2,
-  "GOV.IL": 2,
   "אייס": 1,
   "המחדש": 1,
   "gov.il": 1,
   "ניוזים": 1,
   "News1 מחלקה ראשונה": 1,
-  "INSS": 1
+  "INSS": 1,
+  "אתר החדשות דבר": 1
  },
  "per_lean": {
-  "אחר": 134,
-  "ימין": 130,
-  "שמאל": 105,
-  "מרכז": 52
+  "אחר": 175,
+  "ימין": 170,
+  "שמאל": 148,
+  "מרכז": 73
  },
  "leads": [
+  {
+   "id": "0c9c62613c4ca5c9",
+   "ts": "2026-12-05T10:30:10.909529+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "דיווחים סותרים באיראן: מי הפיל את מטוס הקרב האמריקני? בתקשורת באיראן דיווחו על פגיעה איראנית, בצבא טענו כי דווקא מטוס אחר של צבא ארה\"ב גרם לפגיעה אסף רוזנצוייג |",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-08fcc29052342a1026.htm",
+   "prominence": 10,
+   "rank": 1
+  },
   {
    "id": "ec73a731ccfeef38",
    "ts": "2026-12-04T19:54:07.402727+03:00",
@@ -99,6 +118,24 @@
    "rank": 5
   },
   {
+   "id": "9a3f7536ccecb8cc",
+   "ts": "2026-12-05T10:30:10.909529+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "דיווח באיראן: מערכות ההגנה הפילו מטוס קרב אמריקאי; סנטקום: הטייס חולץ",
+   "link": "https://www.haaretz.co.il/news/world/america/2026-12-05/ty-article/.premium/000001a2-436f-d919-afbb-d3efc3220000",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
    "id": "71a468179dcf9495",
    "ts": "2026-12-04T19:54:07.402727+03:00",
    "source": "haaretz",
@@ -115,9 +152,45 @@
    "link": "https://www.haaretz.co.il/news/dailynews/2026-12-04/ty-article-live/000001a2-3df1-deb1-adee-bfff555e0000?liveBlogItemId=858611338",
    "prominence": 3,
    "rank": 8
+  },
+  {
+   "id": "afd233dcb17a0385",
+   "ts": "2026-12-05T10:30:10.909529+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 14,
+   "lean": "left",
+   "title": "09:17 איראן בהתייחסות רשמית להפלת המטוס האמריקאי: הופל על ידי מטוס אחר של ארה\"ב",
+   "link": "https://www.haaretz.co.il/news/dailynews/2026-12-05/ty-article-live/000001a2-4315-df29-afbb-7fddce860000?liveBlogItemId=1355505338",
+   "prominence": 3,
+   "rank": 9
   }
  ],
  "items": [
+  {
+   "id": "0c9c62613c4ca5c9",
+   "ts": "2026-12-05T10:30:10.909529+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "דיווחים סותרים באיראן: מי הפיל את מטוס הקרב האמריקני? בתקשורת באיראן דיווחו על פגיעה איראנית, בצבא טענו כי דווקא מטוס אחר של צבא ארה\"ב גרם לפגיעה אסף רוזנצוייג |",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-08fcc29052342a1026.htm",
+   "prominence": 10,
+   "rank": 1
+  },
   {
    "id": "f2201665cc430b1d",
    "ts": "2026-11-24T20:31:43.553240+03:00",
@@ -3341,6 +3414,42 @@
    "rank": 7
   },
   {
+   "id": "9a3f7536ccecb8cc",
+   "ts": "2026-12-05T10:30:10.909529+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "דיווח באיראן: מערכות ההגנה הפילו מטוס קרב אמריקאי; סנטקום: הטייס חולץ",
+   "link": "https://www.haaretz.co.il/news/world/america/2026-12-05/ty-article/.premium/000001a2-436f-d919-afbb-d3efc3220000",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
+   "id": "72af3c33928cf161",
+   "ts": "2026-12-05T10:30:10.909529+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "ואנס נפגש עם בכירים מהאזור כדי לתאם ערוצי קשר עם איראן",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-6e59365375242a1026.htm",
+   "prominence": 1,
+   "rank": 16
+  },
+  {
    "id": "55ec85d915cc0c87",
    "ts": "2026-12-05T02:50:00.230259+03:00",
    "source": "n12",
@@ -5463,60 +5572,6 @@
    "link": "https://www.haaretz.co.il/news/politics/2026-10-20/ty-article/.premium/000001a1-599e-d9b6-a9b1-79be3e720000",
    "prominence": 5,
    "rank": 2
-  },
-  {
-   "id": "2debf361ef563671",
-   "ts": "2026-10-20T08:56:19.601437+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "לפני 32 דקות דיווח בסוכנות הידיעות איסנ\"א: אחרי שמקרון טען שהמחאות בגלל המלחמה באיראן, משרד החוץ האיראני באזהרת מ",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-b2661877c9751a1027.htm",
-   "prominence": 1,
-   "rank": 15
-  },
-  {
-   "id": "52c64b60cf9ecdf1",
-   "ts": "2026-10-19T04:08:00.260535+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "00:00 המשמעות מאחורי תמיכת טראמפ בנתניהו - לקראת תקיפה אפשרית באיראן",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-bcc1896963051a1026.htm",
-   "prominence": 1,
-   "rank": 16
-  },
-  {
-   "id": "52c64b60cf9ecdf1",
-   "ts": "2026-10-19T02:02:31.081745+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "00:00 המשמעות מאחורי תמיכת טראמפ בנתניהו - לקראת תקיפה אפשרית באיראן",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-bcc1896963051a1026.htm",
-   "prominence": 1,
-   "rank": 16
   }
  ]
 }
