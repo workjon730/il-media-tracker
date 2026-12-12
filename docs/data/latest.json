@@ -1,55 +1,52 @@
 {
- "generated": "2026-12-11T23:43:54.151397+03:00",
+ "generated": "2026-12-12T13:59:01.428622+03:00",
  "last_24h_total": 278,
  "per_target": {
-  "איראן": 194,
-  "בינה מלאכותית": 84
+  "איראן": 193,
+  "בינה מלאכותית": 85
  },
  "per_source": {
-  "Vietnam.vn": 24,
+  "Vietnam.vn": 26,
   "כאן 11": 23,
+  "YNET": 22,
   "מעריב": 19,
   "גלובס": 18,
-  "YNET": 17,
-  "Tasnim": 17,
-  "מקור ראשון": 14,
-  "סרוגים": 13,
-  "ביזפורטל": 12,
-  "זמן ישראל": 11,
-  "ערוץ 7": 11,
-  "כלכליסט": 10,
-  "כיכר השבת": 10,
-  "אמס": 10,
-  "Israel Defense": 8,
-  "N12": 6,
-  "mako": 6,
-  "וואלה": 5,
-  "TheMarker": 5,
-  "הארץ": 5,
-  "אנשים ומחשבים": 5,
-  "היום": 4,
-  "C14": 3,
-  "בחדרי חרדים": 2,
-  "אפוק": 2,
+  "Tasnim": 18,
+  "מקור ראשון": 16,
+  "ביזפורטל": 15,
+  "סרוגים": 10,
+  "ערוץ 7": 10,
+  "זמן ישראל": 9,
+  "אמס": 9,
+  "כיכר השבת": 9,
+  "כלכליסט": 8,
+  "N12": 7,
+  "mako": 7,
+  "Israel Defense": 7,
+  "וואלה": 6,
+  "TheMarker": 6,
+  "הארץ": 6,
+  "היום": 3,
+  "OrcaRouter": 3,
+  "אנשים ומחשבים": 3,
   "אתר החדשות דבר": 2,
-  "نورنیوز": 2,
   "הידברות": 2,
-  "OrcaRouter": 2,
+  "C14": 2,
   "העין השביעית": 2,
-  "جريدة القدس": 1,
-  "ניוזים": 1,
-  "PassportNews": 1,
-  "GOV.IL": 1,
+  "gov.il": 2,
+  "Techtime": 2,
+  "בחדרי חרדים": 1,
   "Google News (כל האתרים)": 1,
+  "אפוק": 1,
   "Investing.com": 1,
-  "gov.il": 1,
-  "Techtime": 1
+  "עניין מרכזי": 1,
+  "Hayadan": 1
  },
  "per_lean": {
-  "אחר": 115,
-  "שמאל": 69,
-  "ימין": 53,
-  "מרכז": 41
+  "אחר": 112,
+  "שמאל": 79,
+  "ימין": 47,
+  "מרכז": 40
  },
  "leads": [
   {
@@ -69,6 +66,24 @@
    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-eb374904b1662a1026.htm",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "e7da133431b7a245",
+   "ts": "2026-12-12T13:58:56.045311+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 17,
+   "lean": "left",
+   "title": "הלקח מ-72 שעות רצופות של גיחות לאיראן על כדורי מרץ המהפך בקורס טיס נחשף: \"הקושי היה מטורף\"",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-e862a57311562a1026.htm",
+   "prominence": 3,
+   "rank": 9
   }
  ],
  "items": [
@@ -2699,6 +2714,24 @@
    "link": "https://www.haaretz.co.il/news/politics/2026-10-10/ty-article/000001a1-26e9-d0ca-a7b7-beebf8170000",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "e7da133431b7a245",
+   "ts": "2026-12-12T13:58:56.045311+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 17,
+   "lean": "left",
+   "title": "הלקח מ-72 שעות רצופות של גיחות לאיראן על כדורי מרץ המהפך בקורס טיס נחשף: \"הקושי היה מטורף\"",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-e862a57311562a1026.htm",
+   "prominence": 3,
+   "rank": 9
   },
   {
    "id": "90a33efc66db480b",
@@ -5453,24 +5486,6 @@
    "link": "https://www.haaretz.co.il/news/politics/2026-10-21/ty-article/.highlight/000001a1-5eff-d05a-abe9-7fff85d00000",
    "prominence": 5,
    "rank": 2
-  },
-  {
-   "id": "c84474b70af390be",
-   "ts": "2026-10-22T02:14:10.140668+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "22:59 תיעוד מאיראן: עמוד עשן מעל סיריק אחרי הפיצוצים המסתוריים",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-debbd23250061a1027.htm",
-   "prominence": 1,
-   "rank": 16
   }
  ]
 }
