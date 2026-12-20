@@ -1,67 +1,124 @@
 {
- "generated": "2026-12-20T10:57:12.110560+03:00",
- "last_24h_total": 797,
+ "generated": "2026-12-20T17:23:27.691335+03:00",
+ "last_24h_total": 784,
  "per_target": {
-  "איראן": 520,
-  "בינה מלאכותית": 277
+  "איראן": 523,
+  "בינה מלאכותית": 261
  },
  "per_source": {
-  "YNET": 85,
-  "Tasnim": 69,
-  "מעריב": 62,
-  "כאן 11": 54,
-  "Vietnam.vn": 45,
+  "YNET": 86,
+  "Tasnim": 67,
+  "מעריב": 59,
+  "כאן 11": 53,
   "C14": 41,
+  "Vietnam.vn": 41,
   "וואלה": 30,
-  "ביזפורטל": 30,
   "גלובס": 27,
-  "בחדרי חרדים": 25,
-  "הארץ": 24,
-  "זמן ישראל": 24,
-  "היום": 22,
-  "ערוץ 7": 22,
-  "TheMarker": 18,
-  "i24NEWS": 18,
-  "mako": 18,
-  "אמס": 16,
-  "מקור ראשון": 15,
-  "جريدة القدس": 14,
-  "בלינקר": 12,
-  "כלכליסט": 11,
-  "HWzone": 10,
+  "הארץ": 25,
+  "היום": 24,
+  "ביזפורטל": 24,
+  "ערוץ 7": 23,
+  "בחדרי חרדים": 22,
+  "זמן ישראל": 22,
+  "TheMarker": 19,
+  "mako": 19,
+  "i24NEWS": 19,
+  "جريدة القدس": 15,
+  "אמס": 14,
+  "מקור ראשון": 13,
+  "כלכליסט": 10,
+  "בלינקר": 10,
   "כיפה": 9,
-  "קול ברמה": 7,
-  "כיכר השבת": 7,
-  "אתר החדשות דבר": 7,
+  "כיכר השבת": 9,
+  "HWzone": 9,
+  "ynet": 8,
+  "סרוגים": 7,
   "Hayadan": 7,
-  "ynet": 7,
-  "סרוגים": 6,
+  "N12": 7,
   "inss.org.il": 6,
+  "קול ברמה": 6,
   "Israel Defense": 6,
   "פאנדר": 6,
   "AI Blood Test Analyzer": 5,
+  "אתר החדשות דבר": 5,
   "וואלה ספורט": 4,
   "Letem světem Applem": 4,
   "פתח תקווה NEWS": 4,
   "העין השביעית": 4,
-  "רשת 13": 3,
-  "N12": 3,
-  "Investing.com": 2,
+  "רשת 13": 2,
   "JDN": 2,
   "GOV.IL": 2,
+  "HackerNoon": 2,
+  "עמית סגל (טלגרם)": 2,
   "אייס": 1,
+  "Investing.com": 1,
   "אנשים ומחשבים": 1,
   "شبكة يافا الإخبارية": 1,
-  "HackerNoon": 1
+  "IAS": 1
  },
  "per_lean": {
-  "אחר": 292,
-  "שמאל": 246,
+  "אחר": 276,
+  "שמאל": 253,
   "מרכז": 130,
-  "ימין": 129
+  "ימין": 125
  },
- "leads": [],
+ "leads": [
+  {
+   "id": "e77f47c491db6eb1",
+   "ts": "2026-12-20T17:23:20.803244+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "דיווח: המומחה שחוסל בטהראן עסק בטכנולוגיית גרעין לפי דיווחים בתקשורת האיראנית, \"רכב תופת\" התקרב לרכבו של המומחה והתפוצץ. באיראן מגדירים את התקרית כ\"אירוע ביטחוני\" אסף רוזנצוייג, ספיר ליפקין |",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-0d2b951998392a1033.htm",
+   "prominence": 10,
+   "rank": 1
+  },
+  {
+   "id": "81ece0ae2b2fe469",
+   "ts": "2026-12-20T17:23:20.803244+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "דיווח באיראן: מומחה בחברת טכנולוגיה גרעינית נהרג בפיצוץ מכונית",
+   "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-9330-d329-a1a6-bbba3d160000",
+   "prominence": 5,
+   "rank": 2
+  }
+ ],
  "items": [
+  {
+   "id": "e77f47c491db6eb1",
+   "ts": "2026-12-20T17:23:20.803244+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "דיווח: המומחה שחוסל בטהראן עסק בטכנולוגיית גרעין לפי דיווחים בתקשורת האיראנית, \"רכב תופת\" התקרב לרכבו של המומחה והתפוצץ. באיראן מגדירים את התקרית כ\"אירוע ביטחוני\" אסף רוזנצוייג, ספיר ליפקין |",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-0d2b951998392a1033.htm",
+   "prominence": 10,
+   "rank": 1
+  },
   {
    "id": "51e709988d47ed51",
    "ts": "2026-12-11T23:43:46.090947+03:00",
@@ -3393,6 +3450,60 @@
    "rank": 7
   },
   {
+   "id": "81ece0ae2b2fe469",
+   "ts": "2026-12-20T17:23:20.803244+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "דיווח באיראן: מומחה בחברת טכנולוגיה גרעינית נהרג בפיצוץ מכונית",
+   "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-9330-d329-a1a6-bbba3d160000",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
+   "id": "59bdb1f97f35c0f9",
+   "ts": "2026-12-20T17:23:20.803244+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "הנכס המרכזי קרס: איראן מתקרבת ל\"רגע האמת הכלכלי\"",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-13c2a6fdb3292a1033.htm",
+   "prominence": 1,
+   "rank": 11
+  },
+  {
+   "id": "a9aa71e267701dda",
+   "ts": "2026-12-20T17:23:20.803244+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "לפני 58 דקות חיסול דרמטי באיראן | החשד בטהרן: ישראל חיסלה \"מומחה טכנולוגי\" בפיצוץ מכונית",
+   "link": "https://www.mako.co.il/news-shorts/2026-m12_w04/shorts-1614ac74a9392a1033.htm",
+   "prominence": 1,
+   "rank": 15
+  },
+  {
    "id": "4c5de4f4dd765237",
    "ts": "2026-12-13T20:26:12.458921+03:00",
    "source": "n12",
@@ -5389,78 +5500,6 @@
    "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-901b129785a61a1027.htm",
    "prominence": 1,
    "rank": 14
-  },
-  {
-   "id": "2ad7afd9ab78c928",
-   "ts": "2026-10-23T22:06:34.626211+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "פתרון הקריפטו של נתניהו לסנקציות: צעד מסוכן כמו של איראן וצפון קוריאה",
-   "link": "https://www.haaretz.co.il/tmr/news/politics/2026-10-23/ty-article/000001a1-69a2-d29a-a1a5-eba3bb1f0000",
-   "prominence": 5,
-   "rank": 2
-  },
-  {
-   "id": "9187ee07a3ccc298",
-   "ts": "2026-10-23T22:06:34.626211+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "20:25 לא רק איראן: מדינת האויב שהעלתה כוננות",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-31a9098e5ad51a1026.htm",
-   "prominence": 1,
-   "rank": 16
-  },
-  {
-   "id": "2ab2e94a8f977ad3",
-   "ts": "2026-10-23T17:57:37.129957+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "לתוצאות הבחירות עשויה להיות השפעה מכרעת על חידוש המערכה עם איראן",
-   "link": "https://www.haaretz.co.il/news/world/middle-east/2026-10-23/ty-article/.highlight/000001a1-64f6-d46d-a1fd-e4f7ee750000",
-   "prominence": 5,
-   "rank": 3
-  },
-  {
-   "id": "db3d3b0bffcf4f0c",
-   "ts": "2026-10-23T12:57:56.143864+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "המלחמה הפרטית של נתניהו וטראמפ עלולה לקרב את איראן להסדר עם שכנותיה",
-   "link": "https://www.haaretz.co.il/news/world/middle-east/2026-10-23/ty-article/.premium/000001a1-6529-d34e-a1b9-ff6fc86c0000",
-   "prominence": 5,
-   "rank": 4
   }
  ]
 }
