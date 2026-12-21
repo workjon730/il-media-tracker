@@ -1,84 +1,65 @@
 {
- "generated": "2026-12-21T08:20:52.483366+03:00",
- "last_24h_total": 614,
+ "generated": "2026-12-21T17:56:31.946161+03:00",
+ "last_24h_total": 501,
  "per_target": {
-  "איראן": 458,
-  "בינה מלאכותית": 156
+  "איראן": 385,
+  "בינה מלאכותית": 116
  },
  "per_source": {
-  "YNET": 75,
-  "מעריב": 41,
-  "Tasnim": 41,
-  "כאן 11": 41,
-  "C14": 36,
-  "היום": 29,
-  "גלובס": 23,
-  "mako": 23,
-  "i24NEWS": 21,
-  "ערוץ 7": 20,
-  "Vietnam.vn": 20,
-  "TheMarker": 19,
-  "הארץ": 19,
-  "N12": 17,
-  "וואלה": 16,
-  "בחדרי חרדים": 15,
-  "כיכר השבת": 14,
-  "זמן ישראל": 13,
-  "מקור ראשון": 12,
-  "ביזפורטל": 12,
-  "אמס": 10,
-  "סרוגים": 10,
-  "جريدة القدس": 7,
-  "כיפה": 7,
-  "Hayadan": 6,
-  "כלכליסט": 6,
+  "YNET": 51,
+  "מעריב": 35,
+  "Tasnim": 33,
+  "C14": 31,
+  "כאן 11": 31,
+  "היום": 24,
+  "mako": 20,
+  "i24NEWS": 20,
+  "N12": 19,
+  "גלובס": 19,
+  "Vietnam.vn": 17,
+  "TheMarker": 16,
+  "הארץ": 14,
+  "כיכר השבת": 13,
+  "ערוץ 7": 13,
+  "אמס": 12,
+  "סרוגים": 11,
+  "מקור ראשון": 11,
+  "וואלה": 11,
+  "בחדרי חרדים": 10,
+  "זמן ישראל": 10,
+  "ביזפורטל": 8,
+  "Israel Defense": 7,
   "ynet": 6,
   "עמית סגל (טלגרם)": 6,
-  "וואלה ספורט": 5,
-  "inss.org.il": 5,
-  "Israel Defense": 5,
-  "פאנדר": 4,
-  "HackerNoon": 4,
-  "IAS": 4,
-  "AI Blood Test Analyzer": 3,
-  "JDN": 3,
-  "הידברות": 3,
-  "קול ברמה": 2,
-  "בלינקר": 2,
+  "כיפה": 5,
+  "כלכליסט": 5,
+  "JDN": 4,
+  "הידברות": 4,
+  "inss.org.il": 4,
+  "Hayadan": 4,
+  "וואלה ספורט": 3,
+  "IAS": 3,
+  "פאנדר": 3,
+  "OrcaRouter": 3,
   "חדשות אפס שמונה": 2,
-  "רשת 13": 1,
-  "פתח תקווה NEWS": 1,
+  "HackerNoon": 2,
+  "AI Blood Test Analyzer": 2,
+  "רשת 13": 2,
+  "جريدة القدس": 1,
+  "מידה": 1,
   "אתר החדשות דבר": 1,
-  "شبكة يافا الإخبارية": 1,
-  "HWzone": 1,
-  "העין השביעית": 1,
-  "GOV.IL": 1
+  "המרכז הירושלמי לענייני חוץ וביטחון": 1,
+  "מקומון ראשון": 1,
+  "אנשים ומחשבים": 1,
+  "Investing.com": 1
  },
  "per_lean": {
-  "שמאל": 218,
-  "אחר": 172,
-  "מרכז": 114,
-  "ימין": 110
+  "שמאל": 170,
+  "אחר": 138,
+  "מרכז": 98,
+  "ימין": 95
  },
  "leads": [
-  {
-   "id": "e77f47c491db6eb1",
-   "ts": "2026-12-20T17:23:20.803244+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 21,
-   "lean": "left",
-   "title": "דיווח: המומחה שחוסל בטהראן עסק בטכנולוגיית גרעין לפי דיווחים בתקשורת האיראנית, \"רכב תופת\" התקרב לרכבו של המומחה והתפוצץ. באיראן מגדירים את התקרית כ\"אירוע ביטחוני\" אסף רוזנצוייג, ספיר ליפקין |",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-0d2b951998392a1033.htm",
-   "prominence": 10,
-   "rank": 1
-  },
   {
    "id": "ec8f3e802c2874e7",
    "ts": "2026-12-21T08:20:46.439345+03:00",
@@ -98,8 +79,8 @@
    "rank": 1
   },
   {
-   "id": "81ece0ae2b2fe469",
-   "ts": "2026-12-20T17:23:20.803244+03:00",
+   "id": "8605e889048c80d0",
+   "ts": "2026-12-21T17:56:25.752770+03:00",
    "source": "haaretz",
    "source_display": "הארץ",
    "sub_source": "",
@@ -108,12 +89,30 @@
    "groups": [
     "איראן"
    ],
-   "score": 16,
+   "score": 18,
    "lean": "left",
-   "title": "דיווח באיראן: מומחה בחברת טכנולוגיה גרעינית נהרג בפיצוץ מכונית",
-   "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-9330-d329-a1a6-bbba3d160000",
-   "prominence": 5,
-   "rank": 2
+   "title": "נתניהו טען כי יום לפני השבעת הממשלה הורה להיערך לתקוף באיראן",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-98ad-d8db-a7f3-99ed610e0000",
+   "prominence": 10,
+   "rank": 1
+  },
+  {
+   "id": "d30eeeb0dd1d4c4e",
+   "ts": "2026-12-21T17:56:25.752770+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "נתניהו טוען שהורה להיערך לתקוף באיראן ערב השבעת הממשלה ראש האופוזיציה האשים: איזנקוט וליברמן ביטלו את התקיפה; ראש הממשלה השיב: \"מפיץ שקרים כמו שהוא נושם. משתמש בביטחון המדינה לצרכיו\" עמית סגל, דפנה ליאל |",
+   "link": "https://www.mako.co.il/news-politics/2026_q4/Article-64df7ec3cc892a1034.htm",
+   "prominence": 10,
+   "rank": 1
   },
   {
    "id": "b2bce9577daaba42",
@@ -152,6 +151,24 @@
    "rank": 5
   },
   {
+   "id": "9d005e580f7588fb",
+   "ts": "2026-12-21T17:56:25.752770+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "באיראן מאיימים אחרי החיסול: \"יכול להיות ירי טילים\" בכיר בטהראן מזהיר ממדיניות ממשלת איזנקוט: \"המלחמה נכנסה לשלב הקשה ביותר\"",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-86742849cf892a1034.htm",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
    "id": "708a2ac7b891de62",
    "ts": "2026-12-21T08:20:46.439345+03:00",
    "source": "haaretz",
@@ -171,6 +188,24 @@
   }
  ],
  "items": [
+  {
+   "id": "d30eeeb0dd1d4c4e",
+   "ts": "2026-12-21T17:56:25.752770+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "נתניהו טוען שהורה להיערך לתקוף באיראן ערב השבעת הממשלה ראש האופוזיציה האשים: איזנקוט וליברמן ביטלו את התקיפה; ראש הממשלה השיב: \"מפיץ שקרים כמו שהוא נושם. משתמש בביטחון המדינה לצרכיו\" עמית סגל, דפנה ליאל |",
+   "link": "https://www.mako.co.il/news-politics/2026_q4/Article-64df7ec3cc892a1034.htm",
+   "prominence": 10,
+   "rank": 1
+  },
   {
    "id": "ec8f3e802c2874e7",
    "ts": "2026-12-21T08:20:46.439345+03:00",
@@ -1052,6 +1087,24 @@
    "link": "https://www.mako.co.il/news-military/2026_q3/Article-e9c87d19263f0a1027.htm",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "9d005e580f7588fb",
+   "ts": "2026-12-21T17:56:25.752770+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "באיראן מאיימים אחרי החיסול: \"יכול להיות ירי טילים\" בכיר בטהראן מזהיר ממדיניות ממשלת איזנקוט: \"המלחמה נכנסה לשלב הקשה ביותר\"",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-86742849cf892a1034.htm",
+   "prominence": 5,
+   "rank": 2
   },
   {
    "id": "b2bce9577daaba42",
@@ -2692,6 +2745,24 @@
    "rank": 2
   },
   {
+   "id": "8605e889048c80d0",
+   "ts": "2026-12-21T17:56:25.752770+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 18,
+   "lean": "left",
+   "title": "נתניהו טען כי יום לפני השבעת הממשלה הורה להיערך לתקוף באיראן",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-98ad-d8db-a7f3-99ed610e0000",
+   "prominence": 10,
+   "rank": 1
+  },
+  {
    "id": "c417a17e2f356080",
    "ts": "2026-11-29T20:42:25.205755+03:00",
    "source": "haaretz",
@@ -3554,6 +3625,60 @@
    "link": "https://www.mako.co.il/news-world/2026_q4/liveblog-3c98b813de5f0a1027.htm",
    "prominence": 3,
    "rank": 7
+  },
+  {
+   "id": "9d76f8cfc17126fd",
+   "ts": "2026-12-21T17:56:25.752770+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "עכשיו תקיפה באיראן: נתניהו טוען, איזנקוט מכחיש",
+   "link": "https://www.mako.co.il/news-shorts/2026-m12_w04/shorts-74a5b12aed892a1034.htm",
+   "prominence": 1,
+   "rank": 12
+  },
+  {
+   "id": "5f9f9ce8f96e879e",
+   "ts": "2026-12-21T17:56:25.752770+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "15:36 מתקפה חריפה של איזנקוט על נתניהו: \"משקר כמו שהוא נושם, לא בוטלה שום היערכות או תקיפה באיראן\"",
+   "link": "https://www.mako.co.il/news-shorts/2026-m12_w04/shorts-dd117ec3cc892a1034.htm",
+   "prominence": 1,
+   "rank": 15
+  },
+  {
+   "id": "5768c143162825e9",
+   "ts": "2026-12-21T17:56:25.752770+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "15:14 נתניהו בהאשמה חריפה נגד הממשלה: \"נערכנו לתקיפה באיראן - איזנקוט וליברמן ביטלו אותה\"",
+   "link": "https://www.mako.co.il/news-shorts/2026-m12_w04/shorts-36422e879b892a1034.htm",
+   "prominence": 1,
+   "rank": 16
   },
   {
    "id": "ac2c24703e57dc5b",
@@ -5462,114 +5587,6 @@
    "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-36f17b6cd9f61a1026.htm",
    "prominence": 1,
    "rank": 16
-  },
-  {
-   "id": "f7e540d798de5b0d",
-   "ts": "2026-10-25T02:06:52.349042+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "23:50 טראמפ נשאל מתי יתקוף באיראן, והנשיא ענה: \"שאלה מטומטמת, אולי מחר! אתה חושב שאגלה?\"",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-36f17b6cd9f61a1026.htm",
-   "prominence": 1,
-   "rank": 16
-  },
-  {
-   "id": "400035c447e4939e",
-   "ts": "2026-10-24T21:04:11.355015+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "דיווח לא רק מהים: המהלך השקט שנועד לחנוק כלכלית את איראן",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-d89430b36bd61a1026.htm",
-   "prominence": 1,
-   "rank": 11
-  },
-  {
-   "id": "08f45a0677371da9",
-   "ts": "2026-10-24T17:27:17.505179+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "לפני 53 דקות הכחשה ממוסקבה: רוסיה טוענת כי אין כוונה לפנות את מדעניה ממתקן הגרעין בבושהר שבאיראן",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-44e3999bc0e61a1026.htm",
-   "prominence": 1,
-   "rank": 14
-  },
-  {
-   "id": "a7a3ace7a65e590c",
-   "ts": "2026-10-24T08:43:04.428714+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "מקורות: איראן הגבירה את מאמציה להתנקש בדיפלומטים ובבכירים אמריקאים",
-   "link": "https://www.haaretz.co.il/news/world/middle-east/2026-10-24/ty-article/.premium/000001a1-6c06-d34e-a1b9-fe4fe9040000",
-   "prominence": 5,
-   "rank": 5
-  },
-  {
-   "id": "2505500439e4cd0a",
-   "ts": "2026-10-24T08:43:04.428714+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "07:14 התכנית הסודית של איראן: מזימת חיסול",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-c6c5190430c61a1027.htm",
-   "prominence": 1,
-   "rank": 15
-  },
-  {
-   "id": "2ad7afd9ab78c928",
-   "ts": "2026-10-24T03:37:02.154707+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "פתרון הקריפטו של נתניהו לסנקציות: צעד מסוכן כמו של איראן וצפון קוריאה",
-   "link": "https://www.haaretz.co.il/tmr/news/politics/2026-10-23/ty-article/000001a1-69a2-d29a-a1a5-eba3bb1f0000",
-   "prominence": 5,
-   "rank": 2
   }
  ]
 }
