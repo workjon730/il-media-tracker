@@ -1,65 +1,64 @@
 {
- "generated": "2026-12-21T02:25:15.675103+03:00",
- "last_24h_total": 620,
+ "generated": "2026-12-21T08:20:52.483366+03:00",
+ "last_24h_total": 614,
  "per_target": {
-  "איראן": 452,
-  "בינה מלאכותית": 168
+  "איראן": 458,
+  "בינה מלאכותית": 156
  },
  "per_source": {
-  "YNET": 77,
-  "Tasnim": 46,
-  "כאן 11": 42,
+  "YNET": 75,
   "מעריב": 41,
-  "C14": 35,
-  "היום": 25,
+  "Tasnim": 41,
+  "כאן 11": 41,
+  "C14": 36,
+  "היום": 29,
   "גלובס": 23,
-  "Vietnam.vn": 21,
-  "mako": 20,
-  "i24NEWS": 20,
-  "וואלה": 19,
+  "mako": 23,
+  "i24NEWS": 21,
+  "ערוץ 7": 20,
+  "Vietnam.vn": 20,
+  "TheMarker": 19,
   "הארץ": 19,
-  "ערוץ 7": 19,
-  "TheMarker": 17,
-  "זמן ישראל": 16,
+  "N12": 17,
+  "וואלה": 16,
   "בחדרי חרדים": 15,
-  "ביזפורטל": 13,
-  "כיכר השבת": 13,
-  "N12": 12,
+  "כיכר השבת": 14,
+  "זמן ישראל": 13,
   "מקור ראשון": 12,
-  "אמס": 11,
-  "جريدة القدس": 10,
-  "סרוגים": 8,
-  "ynet": 7,
-  "כיפה": 6,
-  "כלכליסט": 6,
+  "ביזפורטל": 12,
+  "אמס": 10,
+  "סרוגים": 10,
+  "جريدة القدس": 7,
+  "כיפה": 7,
   "Hayadan": 6,
+  "כלכליסט": 6,
+  "ynet": 6,
+  "עמית סגל (טלגרם)": 6,
+  "וואלה ספורט": 5,
   "inss.org.il": 5,
   "Israel Defense": 5,
-  "פאנדר": 5,
-  "עמית סגל (טלגרם)": 5,
-  "בלינקר": 4,
-  "וואלה ספורט": 4,
+  "פאנדר": 4,
   "HackerNoon": 4,
-  "קול ברמה": 3,
+  "IAS": 4,
   "AI Blood Test Analyzer": 3,
-  "HWzone": 3,
-  "IAS": 3,
-  "פתח תקווה NEWS": 2,
-  "אתר החדשות דבר": 2,
-  "העין השביעית": 2,
-  "GOV.IL": 2,
-  "JDN": 2,
-  "הידברות": 2,
+  "JDN": 3,
+  "הידברות": 3,
+  "קול ברמה": 2,
+  "בלינקר": 2,
   "חדשות אפס שמונה": 2,
-  "Letem světem Applem": 1,
   "רשת 13": 1,
-  "شبكة يافا الإخبارية": 1
+  "פתח תקווה NEWS": 1,
+  "אתר החדשות דבר": 1,
+  "شبكة يافا الإخبارية": 1,
+  "HWzone": 1,
+  "העין השביעית": 1,
+  "GOV.IL": 1
  },
  "per_lean": {
-  "שמאל": 216,
-  "אחר": 188,
-  "מרכז": 109,
-  "ימין": 107
+  "שמאל": 218,
+  "אחר": 172,
+  "מרכז": 114,
+  "ימין": 110
  },
  "leads": [
   {
@@ -81,6 +80,24 @@
    "rank": 1
   },
   {
+   "id": "ec8f3e802c2874e7",
+   "ts": "2026-12-21T08:20:46.439345+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "איזנקוט צפוי להגיד לטראמפ: לא אבטיח מה שלא אוכל לקיים שואף להחזיר את ערוצי התקשורת בין המדינות, לבנות אמון עם הנשיא ולגבש אסטרטגיית ניצחון על איראן | אלו תוכניות רה\"מ לקראת הפגישה ברק רביד |",
+   "link": "https://www.mako.co.il/news-diplomatic/2026_q4/Article-584953e0cc592a1034.htm",
+   "prominence": 10,
+   "rank": 1
+  },
+  {
    "id": "81ece0ae2b2fe469",
    "ts": "2026-12-20T17:23:20.803244+03:00",
    "source": "haaretz",
@@ -97,9 +114,81 @@
    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-9330-d329-a1a6-bbba3d160000",
    "prominence": 5,
    "rank": 2
+  },
+  {
+   "id": "b2bce9577daaba42",
+   "ts": "2026-12-21T08:20:46.439345+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "מאיראן ועד יו\"ש: 7 הנושאים שיעלו בפגישת איזנקוט וטראמפ",
+   "link": "https://www.mako.co.il/news-diplomatic/2026_q4/Article-4ae625801b092a1033.htm",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
+   "id": "c571f9ed44f74fff",
+   "ts": "2026-12-21T08:20:46.439345+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "ai",
+   "target_display": "בינה מלאכותית",
+   "groups": [
+    "טכנולוגיה"
+   ],
+   "score": 14,
+   "lean": "left",
+   "title": "כמו בדיסטופיה: הסוכנים של OpenAI יצאו משליטה התחילו לשיר וארגנו \"חתונה קבוצתית\": החברה בלמה את הניסוי במהירות",
+   "link": "https://www.mako.co.il/news-money/tech12/Article-899203b6f4692a1034.htm",
+   "prominence": 5,
+   "rank": 5
+  },
+  {
+   "id": "708a2ac7b891de62",
+   "ts": "2026-12-21T08:20:46.439345+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "ai",
+   "target_display": "בינה מלאכותית",
+   "groups": [
+    "טכנולוגיה"
+   ],
+   "score": 10,
+   "lean": "left",
+   "title": "05:24 הסנאט האמריקאי אישר הגבלות על ייצוא שבבי בינה מלאכותית לסין",
+   "link": "https://www.haaretz.co.il/news/dailynews/2026-12-21/ty-article-live/000001a2-957c-dec8-afff-9fffdd4c0000?liveBlogItemId=1309381343",
+   "prominence": 3,
+   "rank": 9
   }
  ],
  "items": [
+  {
+   "id": "ec8f3e802c2874e7",
+   "ts": "2026-12-21T08:20:46.439345+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "איזנקוט צפוי להגיד לטראמפ: לא אבטיח מה שלא אוכל לקיים שואף להחזיר את ערוצי התקשורת בין המדינות, לבנות אמון עם הנשיא ולגבש אסטרטגיית ניצחון על איראן | אלו תוכניות רה\"מ לקראת הפגישה ברק רביד |",
+   "link": "https://www.mako.co.il/news-diplomatic/2026_q4/Article-584953e0cc592a1034.htm",
+   "prominence": 10,
+   "rank": 1
+  },
   {
    "id": "e77f47c491db6eb1",
    "ts": "2026-12-20T17:23:20.803244+03:00",
@@ -963,6 +1052,24 @@
    "link": "https://www.mako.co.il/news-military/2026_q3/Article-e9c87d19263f0a1027.htm",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "b2bce9577daaba42",
+   "ts": "2026-12-21T08:20:46.439345+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "מאיראן ועד יו\"ש: 7 הנושאים שיעלו בפגישת איזנקוט וטראמפ",
+   "link": "https://www.mako.co.il/news-diplomatic/2026_q4/Article-4ae625801b092a1033.htm",
+   "prominence": 5,
+   "rank": 2
   },
   {
    "id": "cb21a75c2c733da8",
@@ -5449,42 +5556,6 @@
   {
    "id": "2ad7afd9ab78c928",
    "ts": "2026-10-24T03:37:02.154707+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "פתרון הקריפטו של נתניהו לסנקציות: צעד מסוכן כמו של איראן וצפון קוריאה",
-   "link": "https://www.haaretz.co.il/tmr/news/politics/2026-10-23/ty-article/000001a1-69a2-d29a-a1a5-eba3bb1f0000",
-   "prominence": 5,
-   "rank": 2
-  },
-  {
-   "id": "326f5b9d8eb58c7c",
-   "ts": "2026-10-24T03:37:02.154707+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "23:05 טראמפ: ״יתכן שנבצע עוד מבצע באיראן, או שהם יסכימו לתנאים שלנו״",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w04/shorts-901b129785a61a1027.htm",
-   "prominence": 1,
-   "rank": 14
-  },
-  {
-   "id": "2ad7afd9ab78c928",
-   "ts": "2026-10-24T01:05:33.934624+03:00",
    "source": "haaretz",
    "source_display": "הארץ",
    "sub_source": "",
