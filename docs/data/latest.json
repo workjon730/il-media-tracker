@@ -1,83 +1,68 @@
 {
- "generated": "2026-12-22T06:51:08.023787+03:00",
- "last_24h_total": 497,
+ "generated": "2026-12-22T14:23:43.836396+03:00",
+ "last_24h_total": 499,
  "per_target": {
   "איראן": 383,
-  "בינה מלאכותית": 114
+  "בינה מלאכותית": 116
  },
  "per_source": {
-  "YNET": 41,
-  "מעריב": 40,
-  "Tasnim": 31,
-  "כאן 11": 31,
-  "הארץ": 24,
-  "C14": 24,
-  "N12": 21,
-  "גלובס": 20,
-  "TheMarker": 17,
-  "i24NEWS": 16,
-  "mako": 16,
-  "וואלה": 16,
-  "היום": 14,
+  "YNET": 39,
+  "מעריב": 38,
+  "כאן 11": 32,
+  "Tasnim": 30,
+  "הארץ": 29,
+  "גלובס": 21,
+  "C14": 21,
+  "N12": 19,
+  "וואלה": 19,
+  "זמן ישראל": 15,
+  "OrcaRouter": 15,
+  "TheMarker": 14,
+  "כיכר השבת": 13,
+  "mako": 13,
+  "i24NEWS": 13,
   "אמס": 13,
-  "זמן ישראל": 13,
-  "OrcaRouter": 13,
-  "כיכר השבת": 12,
-  "מקור ראשון": 11,
-  "Vietnam.vn": 11,
-  "ynet": 10,
+  "ynet": 12,
+  "היום": 12,
+  "מקור ראשון": 12,
+  "רשת 13": 11,
   "סרוגים": 10,
-  "ערוץ 7": 9,
-  "ביזפורטל": 8,
-  "Israel Defense": 8,
-  "רשת 13": 8,
-  "JDN": 6,
-  "הידברות": 5,
-  "כיפה": 5,
-  "עמית סגל (טלגרם)": 5,
-  "בחדרי חרדים": 4,
-  "כלכליסט": 4,
-  "Hayadan": 3,
+  "ביזפורטל": 10,
+  "Israel Defense": 9,
+  "JDN": 8,
+  "ערוץ 7": 7,
+  "עמית סגל (טלגרם)": 6,
+  "Vietnam.vn": 5,
+  "פאנדר": 4,
+  "הידברות": 4,
+  "Investing.com": 4,
+  "جريدة القدس": 4,
   "מידה": 3,
+  "כיפה": 3,
   "המרכז הירושלמי לענייני חוץ וביטחון": 3,
-  "جريدة القدس": 3,
-  "inss.org.il": 2,
+  "כלכליסט": 3,
+  "Hayadan": 3,
+  "אנשים ומחשבים": 3,
+  "Google News (כל האתרים)": 3,
+  "אפוק": 3,
   "אתר החדשות דבר": 2,
-  "פאנדר": 2,
+  "בחדרי חרדים": 2,
   "מקומון ראשון": 2,
-  "אנשים ומחשבים": 2,
-  "Investing.com": 2,
-  "Google News (כל האתרים)": 2,
-  "אפוק": 2,
+  "inss.org.il": 1,
+  "haifa.muni.il": 1,
   "וואלה ספורט": 1,
-  "IAS": 1,
-  "AI Blood Test Analyzer": 1
+  "המחדש": 1,
+  "עניין מרכזי": 1,
+  "ספונסר": 1,
+  "בלינקר": 1
  },
  "per_lean": {
-  "שמאל": 184,
-  "אחר": 138,
-  "מרכז": 90,
-  "ימין": 85
+  "שמאל": 188,
+  "אחר": 143,
+  "מרכז": 84,
+  "ימין": 84
  },
  "leads": [
-  {
-   "id": "ec8f3e802c2874e7",
-   "ts": "2026-12-21T08:20:46.439345+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 21,
-   "lean": "left",
-   "title": "איזנקוט צפוי להגיד לטראמפ: לא אבטיח מה שלא אוכל לקיים שואף להחזיר את ערוצי התקשורת בין המדינות, לבנות אמון עם הנשיא ולגבש אסטרטגיית ניצחון על איראן | אלו תוכניות רה\"מ לקראת הפגישה ברק רביד |",
-   "link": "https://www.mako.co.il/news-diplomatic/2026_q4/Article-584953e0cc592a1034.htm",
-   "prominence": 10,
-   "rank": 1
-  },
   {
    "id": "8605e889048c80d0",
    "ts": "2026-12-21T17:56:25.752770+03:00",
@@ -151,8 +136,8 @@
    "rank": 1
   },
   {
-   "id": "b2bce9577daaba42",
-   "ts": "2026-12-21T08:20:46.439345+03:00",
+   "id": "0a571929276eb465",
+   "ts": "2026-12-22T14:23:38.340874+03:00",
    "source": "n12",
    "source_display": "N12",
    "sub_source": "",
@@ -161,30 +146,12 @@
    "groups": [
     "איראן"
    ],
-   "score": 19,
+   "score": 21,
    "lean": "left",
-   "title": "מאיראן ועד יו\"ש: 7 הנושאים שיעלו בפגישת איזנקוט וטראמפ",
-   "link": "https://www.mako.co.il/news-diplomatic/2026_q4/Article-4ae625801b092a1033.htm",
-   "prominence": 5,
-   "rank": 2
-  },
-  {
-   "id": "c571f9ed44f74fff",
-   "ts": "2026-12-21T08:20:46.439345+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "ai",
-   "target_display": "בינה מלאכותית",
-   "groups": [
-    "טכנולוגיה"
-   ],
-   "score": 14,
-   "lean": "left",
-   "title": "כמו בדיסטופיה: הסוכנים של OpenAI יצאו משליטה התחילו לשיר וארגנו \"חתונה קבוצתית\": החברה בלמה את הניסוי במהירות",
-   "link": "https://www.mako.co.il/news-money/tech12/Article-899203b6f4692a1034.htm",
-   "prominence": 5,
-   "rank": 5
+   "title": "קרב גרסאות איזנקוט אמר שלא עודכן, נתניהו תקף: \"הצגתי באריכות\" הנחיית נתניהו ערב ההשבעה לתקוף באיראן מעוררת סערה: כל צד מציג גרסה סותרת. ליברמן תקף: \"מצבו הנפשי של נתניהו משפיע על קצב השקרים\" ניר דבורי, ניצן שפירא |",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-10a137d1b5c92a1034.htm",
+   "prominence": 10,
+   "rank": 1
   },
   {
    "id": "9d005e580f7588fb",
@@ -259,25 +226,61 @@
    "rank": 4
   },
   {
-   "id": "708a2ac7b891de62",
-   "ts": "2026-12-21T08:20:46.439345+03:00",
+   "id": "00b96d51e5152027",
+   "ts": "2026-12-22T14:23:38.340874+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "בפגישה עם טראמפ: השינוי בעמדה הישראלית שיציג איזנקוט רה\"מ יאמר לנשיא ארה\"ב: השמדת הגרעין היא המטרה העיקרית באיראן ולא הפלת המשטר",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-b9a9aabe0fc92a1034.htm",
+   "prominence": 5,
+   "rank": 4
+  },
+  {
+   "id": "ae6bbdd508d8ffc3",
+   "ts": "2026-12-22T06:51:04.263068+03:00",
    "source": "haaretz",
    "source_display": "הארץ",
    "sub_source": "",
-   "target": "ai",
-   "target_display": "בינה מלאכותית",
+   "target": "iran",
+   "target_display": "איראן",
    "groups": [
-    "טכנולוגיה"
+    "איראן"
    ],
-   "score": 10,
+   "score": 14,
    "lean": "left",
-   "title": "05:24 הסנאט האמריקאי אישר הגבלות על ייצוא שבבי בינה מלאכותית לסין",
-   "link": "https://www.haaretz.co.il/news/dailynews/2026-12-21/ty-article-live/000001a2-957c-dec8-afff-9fffdd4c0000?liveBlogItemId=1309381343",
+   "title": "03:13 בניגוד לטענת נתניהו, איזנקוט אמר כי לא עודכן על הוראתו להיערך לתקיפה באיראן",
+   "link": "https://www.haaretz.co.il/news/dailynews/2026-12-22/ty-article-live/000001a2-9a9b-d8db-a7f3-9bfb198e0000?liveBlogItemId=148062868",
    "prominence": 3,
-   "rank": 9
+   "rank": 10
   }
  ],
  "items": [
+  {
+   "id": "0a571929276eb465",
+   "ts": "2026-12-22T14:23:38.340874+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "קרב גרסאות איזנקוט אמר שלא עודכן, נתניהו תקף: \"הצגתי באריכות\" הנחיית נתניהו ערב ההשבעה לתקוף באיראן מעוררת סערה: כל צד מציג גרסה סותרת. ליברמן תקף: \"מצבו הנפשי של נתניהו משפיע על קצב השקרים\" ניר דבורי, ניצן שפירא |",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-10a137d1b5c92a1034.htm",
+   "prominence": 10,
+   "rank": 1
+  },
   {
    "id": "2522f1172b2874c6",
    "ts": "2026-12-22T06:51:04.263068+03:00",
@@ -1213,6 +1216,24 @@
    "link": "https://www.mako.co.il/news-military/2026_q3/Article-e9c87d19263f0a1027.htm",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "00b96d51e5152027",
+   "ts": "2026-12-22T14:23:38.340874+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "בפגישה עם טראמפ: השינוי בעמדה הישראלית שיציג איזנקוט רה\"מ יאמר לנשיא ארה\"ב: השמדת הגרעין היא המטרה העיקרית באיראן ולא הפלת המשטר",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-b9a9aabe0fc92a1034.htm",
+   "prominence": 5,
+   "rank": 4
   },
   {
    "id": "7867c0e593de7d14",
@@ -3771,6 +3792,24 @@
    "rank": 7
   },
   {
+   "id": "255f77338d6920e4",
+   "ts": "2026-12-22T14:23:38.340874+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "עכשיו איזנקוט פנה ליו\"ר ועדת החוץ והביטחון בבקשה לזמן דיון דחוף בנושא התקיפה שלא הייתה באיראן",
+   "link": "https://www.mako.co.il/news-shorts/2026-m12_w04/shorts-a5692a9c77d92a1033.htm",
+   "prominence": 1,
+   "rank": 16
+  },
+  {
    "id": "64f94d8692c78a9d",
    "ts": "2026-12-22T06:51:04.263068+03:00",
    "source": "haaretz",
@@ -5623,60 +5662,6 @@
    "link": "https://www.mako.co.il/news-shorts/2026-m10_w05/shorts-62a50568dd781a1026.htm",
    "prominence": 1,
    "rank": 15
-  },
-  {
-   "id": "1b103c0167577d74",
-   "ts": "2026-10-28T23:58:41.042440+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "21:54 דיווח: מתקיימות התייעצויות בין המתווכות לאיראן לקיום פגישה בטורקיה, שבה ידונו גם על הגרעין",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w05/shorts-362ce447e0481a1026.htm",
-   "prominence": 1,
-   "rank": 16
-  },
-  {
-   "id": "e75dfbbad2db8a5c",
-   "ts": "2026-10-28T11:19:43.606803+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "08:58 הנשיא טראמפ רומז למהלך אפשרי באיראן: \"אתם תראו בעוד כשבועיים\"",
-   "link": "https://www.mako.co.il/news-shorts/2026-m10_w05/shorts-3cea9f18d3181a1027.htm",
-   "prominence": 1,
-   "rank": 17
-  },
-  {
-   "id": "686e736374741781",
-   "ts": "2026-10-26T22:12:02.073604+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "בכירים במוסד התנגדו לפעולות באיראן מחשש לשיקולים פוליטיים של נתניהו",
-   "link": "https://www.haaretz.co.il/news/elections/2026-10-26/ty-article/.premium/000001a1-78a0-d682-a7af-78a615390000",
-   "prominence": 5,
-   "rank": 4
   }
  ]
 }
