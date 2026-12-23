@@ -1,90 +1,70 @@
 {
- "generated": "2026-12-23T03:23:14.482444+03:00",
- "last_24h_total": 533,
+ "generated": "2026-12-23T10:07:30.150687+03:00",
+ "last_24h_total": 527,
  "per_target": {
-  "איראן": 380,
-  "בינה מלאכותית": 153
+  "איראן": 377,
+  "בינה מלאכותית": 150
  },
  "per_source": {
-  "YNET": 44,
-  "כאן 11": 36,
-  "מעריב": 32,
-  "C14": 30,
-  "הארץ": 28,
-  "Tasnim": 26,
-  "וואלה": 24,
-  "גלובס": 20,
-  "ביזפורטל": 20,
-  "N12": 19,
-  "היום": 19,
-  "כיכר השבת": 15,
-  "זמן ישראל": 15,
-  "סרוגים": 13,
+  "YNET": 45,
+  "כאן 11": 38,
+  "C14": 33,
+  "מעריב": 29,
+  "הארץ": 25,
+  "ביזפורטל": 24,
+  "היום": 22,
+  "Tasnim": 22,
+  "N12": 20,
+  "וואלה": 20,
+  "זמן ישראל": 19,
+  "גלובס": 17,
+  "כיכר השבת": 16,
+  "סרוגים": 15,
+  "בחדרי חרדים": 14,
   "רשת 13": 12,
-  "OrcaRouter": 12,
-  "מקור ראשון": 11,
-  "TheMarker": 10,
-  "mako": 10,
-  "JDN": 10,
-  "Israel Defense": 9,
-  "בחדרי חרדים": 9,
-  "ynet": 8,
+  "JDN": 11,
+  "מקור ראשון": 10,
   "אמס": 8,
-  "i24NEWS": 8,
-  "ערוץ 7": 8,
-  "פאנדר": 7,
-  "Google News (כל האתרים)": 6,
-  "אפוק": 5,
+  "mako": 8,
+  "פאנדר": 8,
+  "Israel Defense": 8,
+  "TheMarker": 7,
+  "ערוץ 7": 7,
+  "i24NEWS": 7,
+  "Google News (כל האתרים)": 7,
+  "Vietnam.vn": 7,
+  "ynet": 5,
   "אנשים ומחשבים": 5,
-  "עמית סגל (טלגרם)": 5,
-  "Vietnam.vn": 5,
+  "וואלה ספורט": 4,
+  "אפוק": 4,
   "جريدة القدس": 4,
-  "Investing.com": 4,
   "כלכליסט": 4,
   "Hayadan": 4,
+  "בלינקר": 4,
+  "עמית סגל (טלגרם)": 4,
   "haifa.muni.il": 3,
-  "וואלה ספורט": 3,
   "המחדש": 3,
-  "בלינקר": 3,
-  "הידברות": 2,
-  "כיפה": 2,
+  "Investing.com": 3,
+  "כיפה": 3,
+  "אתר החדשות דבר": 3,
+  "OrcaRouter": 2,
   "Mako": 2,
-  "מידה": 1,
-  "המרכז הירושלמי לענייני חוץ וביטחון": 1,
-  "מקומון ראשון": 1,
+  "קול ברמה": 2,
+  "BE106": 2,
+  "IAS": 2,
   "עניין מרכזי": 1,
   "ספונסר": 1,
   "Letem světem Applem": 1,
-  "אתר החדשות דבר": 1,
-  "קול ברמה": 1,
-  "BE106": 1,
-  "IAS": 1
+  "לדעת": 1,
+  "מידה": 1
  },
  "per_lean": {
-  "שמאל": 191,
-  "אחר": 158,
-  "ימין": 105,
-  "מרכז": 79
+  "שמאל": 180,
+  "אחר": 151,
+  "ימין": 121,
+  "מרכז": 75
  },
  "leads": [
-  {
-   "id": "2522f1172b2874c6",
-   "ts": "2026-12-22T06:51:04.263068+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 21,
-   "lean": "left",
-   "title": "קרב הגרסאות על התקיפה באיראן והטענות הקשות מהפקודה שניסה נתניהו להוריד ערב ההשבעה ועד להאשמת ליברמן וההבטחה שראש האופוזיציה \"ייתן את הדין\" | ההצהרות והשאלות הפתוחות עמית סגל, ירון אברהם |",
-   "link": "https://www.mako.co.il/news-military/2026_q4/Article-c6e394ce92a92a1034.htm",
-   "prominence": 10,
-   "rank": 1
-  },
   {
    "id": "0a571929276eb465",
    "ts": "2026-12-22T14:23:38.340874+03:00",
@@ -122,26 +102,8 @@
    "rank": 1
   },
   {
-   "id": "64f94d8692c78a9d",
-   "ts": "2026-12-22T06:51:04.263068+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "בניגוד לטענת נתניהו, איזנקוט לא עודכן על הוראתו להיערך לתקיפה באיראן",
-   "link": "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/000001a2-9b0a-dc5c-ada3-dfbb043e0000",
-   "prominence": 5,
-   "rank": 3
-  },
-  {
-   "id": "7867c0e593de7d14",
-   "ts": "2026-12-22T06:51:04.263068+03:00",
+   "id": "c49941852bb66be5",
+   "ts": "2026-12-23T10:07:24.724475+03:00",
    "source": "n12",
    "source_display": "N12",
    "sub_source": "",
@@ -150,12 +112,12 @@
    "groups": [
     "איראן"
    ],
-   "score": 19,
+   "score": 21,
    "lean": "left",
-   "title": "דיווחים באיראן: זה המהנדס שחוסל בפיצוץ הרכב בטהראן כלי תקשורת טוענים שמילא תפקיד משמעותי בייצור נשק כימי וביולוגי עבור המשטר",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-f03d467daaa92a1034.htm",
-   "prominence": 5,
-   "rank": 4
+   "title": "היעד באיראן וההתעניינות בגל: איזנקוט חושף מה היה בשיחה רה\"מ לאחר הפגישה עם טראמפ: \"הסכמנו שהמטרה - מניעת יכולות גרעין\". הוא הוסיף שהוחלט על הקמת צוות אסטרטגי משותף, והתייחס לנשק הכימי ירון אברהם |",
+   "link": "https://www.mako.co.il/news-diplomatic/2026_q4/Article-9729339f4c0a2a1034.htm",
+   "prominence": 10,
+   "rank": 1
   },
   {
    "id": "00b96d51e5152027",
@@ -212,8 +174,8 @@
    "rank": 5
   },
   {
-   "id": "ae6bbdd508d8ffc3",
-   "ts": "2026-12-22T06:51:04.263068+03:00",
+   "id": "b10b967a2c4d107e",
+   "ts": "2026-12-23T10:07:24.724475+03:00",
    "source": "haaretz",
    "source_display": "הארץ",
    "sub_source": "",
@@ -222,12 +184,12 @@
    "groups": [
     "איראן"
    ],
-   "score": 14,
+   "score": 16,
    "lean": "left",
-   "title": "03:13 בניגוד לטענת נתניהו, איזנקוט אמר כי לא עודכן על הוראתו להיערך לתקיפה באיראן",
-   "link": "https://www.haaretz.co.il/news/dailynews/2026-12-22/ty-article-live/000001a2-9a9b-d8db-a7f3-9bfb198e0000?liveBlogItemId=148062868",
-   "prominence": 3,
-   "rank": 10
+   "title": "טראמפ לצד איזנקוט: אנחנו לא ממהרים עם איראן, אין תוכנית מיידית לתקוף",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9e8a-dba8-a5f6-bfda4f760000",
+   "prominence": 5,
+   "rank": 2
   },
   {
    "id": "f285b027fe114082",
@@ -246,9 +208,45 @@
    "link": "https://www.haaretz.co.il/news/dailynews/2026-12-23/ty-article-live/000001a2-9fc3-dba8-a5f6-bfdba0a60000?liveBlogItemId=203961228",
    "prominence": 3,
    "rank": 9
+  },
+  {
+   "id": "8d78b24095b7984b",
+   "ts": "2026-12-23T10:07:24.724475+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 17,
+   "lean": "left",
+   "title": "פרסום ראשון התקיפה שלא הייתה באיראן והמסמך הסודי של הרמטכ\"ל",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-89b33d3f4fe92a1034.htm",
+   "prominence": 3,
+   "rank": 10
   }
  ],
  "items": [
+  {
+   "id": "c49941852bb66be5",
+   "ts": "2026-12-23T10:07:24.724475+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "היעד באיראן וההתעניינות בגל: איזנקוט חושף מה היה בשיחה רה\"מ לאחר הפגישה עם טראמפ: \"הסכמנו שהמטרה - מניעת יכולות גרעין\". הוא הוסיף שהוחלט על הקמת צוות אסטרטגי משותף, והתייחס לנשק הכימי ירון אברהם |",
+   "link": "https://www.mako.co.il/news-diplomatic/2026_q4/Article-9729339f4c0a2a1034.htm",
+   "prominence": 10,
+   "rank": 1
+  },
   {
    "id": "29d7e93f65afdfa5",
    "ts": "2026-12-23T03:23:07.889168+03:00",
@@ -3166,6 +3164,24 @@
    "rank": 1
   },
   {
+   "id": "8d78b24095b7984b",
+   "ts": "2026-12-23T10:07:24.724475+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 17,
+   "lean": "left",
+   "title": "פרסום ראשון התקיפה שלא הייתה באיראן והמסמך הסודי של הרמטכ\"ל",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-89b33d3f4fe92a1034.htm",
+   "prominence": 3,
+   "rank": 10
+  },
+  {
    "id": "e7da133431b7a245",
    "ts": "2026-12-12T13:58:56.045311+03:00",
    "source": "n12",
@@ -3830,6 +3846,24 @@
    "link": "https://www.mako.co.il/news-world/2026_q4/liveblog-3c98b813de5f0a1027.htm",
    "prominence": 3,
    "rank": 7
+  },
+  {
+   "id": "b10b967a2c4d107e",
+   "ts": "2026-12-23T10:07:24.724475+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "טראמפ לצד איזנקוט: אנחנו לא ממהרים עם איראן, אין תוכנית מיידית לתקוף",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9e8a-dba8-a5f6-bfda4f760000",
+   "prominence": 5,
+   "rank": 2
   },
   {
    "id": "7907bfd0782de837",
@@ -5594,60 +5628,6 @@
    "link": "https://www.haaretz.co.il/news/elections/2026-11-01/ty-article/.highlight/000001a1-93bb-d03f-aded-dbff4deb0000",
    "prominence": 5,
    "rank": 2
-  },
-  {
-   "id": "094834066b6e7bbc",
-   "ts": "2026-10-31T20:39:41.696100+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "ארה\"ב ואיראן רוצות משא ומתן ואיום המלחמה הופך לקלף מיקוח",
-   "link": "https://www.haaretz.co.il/news/world/middle-east/2026-10-30/ty-article/.premium/000001a1-8988-dbb9-a7ef-fbfc00290000",
-   "prominence": 5,
-   "rank": 2
-  },
-  {
-   "id": "80e5199580c26587",
-   "ts": "2026-10-31T20:39:41.696100+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "שר החוץ של איראן: \"פתיחת מצר הורמוז תסלול את הדרך לשיחות עם ארה\"ב\"",
-   "link": "https://www.haaretz.co.il/news/dailynews/2026-10-31/ty-article-live/000001a1-8f0b-def7-adad-8ffbb5760000?liveBlogItemId=1574061481",
-   "prominence": 5,
-   "rank": 3
-  },
-  {
-   "id": "8998d251cc9a5963",
-   "ts": "2026-10-31T15:14:15.712156+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "התקדמות במגעים להסכם? צוותי המו\"מ המריאו מאיראן לדוחא",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-8079c1f021f81a1026.htm",
-   "prominence": 1,
-   "rank": 17
   }
  ]
 }
