@@ -1,68 +1,87 @@
 {
- "generated": "2026-12-27T17:27:12.642460+03:00",
- "last_24h_total": 722,
+ "generated": "2026-12-27T22:38:18.999169+03:00",
+ "last_24h_total": 711,
  "per_target": {
-  "איראן": 512,
-  "בינה מלאכותית": 210
+  "איראן": 507,
+  "בינה מלאכותית": 204
  },
  "per_source": {
-  "מעריב": 76,
-  "YNET": 75,
+  "YNET": 74,
+  "מעריב": 68,
   "כאן 11": 49,
   "כיכר השבת": 41,
-  "ערוץ 7": 39,
-  "TheMarker": 34,
-  "היום": 34,
-  "Tasnim": 34,
-  "הארץ": 31,
-  "זמן ישראל": 24,
-  "C14": 24,
-  "Vietnam.vn": 24,
-  "ביזפורטל": 22,
+  "TheMarker": 35,
+  "ערוץ 7": 35,
+  "Tasnim": 35,
+  "היום": 31,
+  "הארץ": 30,
+  "C14": 27,
+  "זמן ישראל": 23,
+  "Vietnam.vn": 23,
   "גלובס": 19,
+  "ביזפורטל": 18,
   "OrcaRouter": 17,
   "אתר החדשות דבר": 15,
-  "וואלה": 12,
-  "ynet": 11,
-  "mako": 10,
+  "ynet": 12,
+  "וואלה": 11,
   "www.inss.org.il": 10,
-  "מקור ראשון": 8,
-  "i24NEWS": 8,
+  "מקור ראשון": 10,
+  "mako": 9,
+  "i24NEWS": 9,
   "אמס": 8,
-  "סרוגים": 7,
-  "כיפה": 7,
-  "Hayadan": 6,
-  "בחדרי חרדים": 6,
-  "N12": 5,
-  "כלכליסט": 5,
+  "סרוגים": 8,
+  "בחדרי חרדים": 7,
+  "Hayadan": 7,
+  "N12": 6,
+  "כיפה": 6,
+  "Google News (כל האתרים)": 5,
   "חב״ד און ליין": 5,
   "המכון הישראלי לדמוקרטיה": 5,
   "שווים": 5,
-  "פורטל נס ציונה שלי": 5,
-  "כל העיר ירושלים": 5,
-  "המרכז הירושלמי לענייני חוץ וביטחון": 4,
+  "כלכליסט": 4,
+  "פורטל נס ציונה שלי": 4,
+  "כל העיר ירושלים": 4,
   "פאנדר": 4,
-  "GOV.IL": 4,
-  "Google News (כל האתרים)": 4,
-  "וואלה ספורט": 3,
+  "Israel Defense": 4,
+  "המרכז הירושלמי לענייני חוץ וביטחון": 3,
+  "GOV.IL": 3,
   "Microsoft": 3,
-  "ספונסר": 3,
+  "Investing.com": 3,
+  "וואלה ספורט": 2,
+  "ספונסר": 2,
   "Mako": 2,
-  "Investing.com": 2,
-  "Israel Defense": 2,
+  "JDN": 2,
+  "המחדש": 2,
+  "אנשים ומחשבים": 2,
+  "עמית סגל (טלגרם)": 2,
   "רשת 13": 1,
-  "עמית סגל (טלגרם)": 1,
-  "JDN": 1,
-  "המחדש": 1,
-  "אנשים ומחשבים": 1
+  "הידברות": 1
  },
  "per_lean": {
-  "אחר": 239,
-  "שמאל": 228,
-  "מרכז": 137,
-  "ימין": 118
+  "אחר": 233,
+  "שמאל": 227,
+  "מרכז": 127,
+  "ימין": 124
  },
  "leads": [
+  {
+   "id": "69388347230b6992",
+   "ts": "2026-12-27T22:38:12.020042+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "חשיפת חדשות 12 ארה\"ב לאיראן במכתב סודי: \"מו\"מ ישיר למניעת הסלמה\" המסר החשאי שהגיע לידי חדשות 12 חושף דרישה למגעים ישירים תוך ימים ללא מתווכים, סירוב קטארי - ואיש עסקים הודי שעורר חשד עמית סגל, ברק רביד |",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-96f81d51b88b2a1033.htm",
+   "prominence": 10,
+   "rank": 1
+  },
   {
    "id": "fa708945b9b7c0df",
    "ts": "2026-12-27T17:27:04.767734+03:00",
@@ -80,9 +99,63 @@
    "link": "https://www.mako.co.il/news-law/2026_q4/Article-1883ad0db97b2a1033.htm",
    "prominence": 5,
    "rank": 2
+  },
+  {
+   "id": "ed581ab58e1f6956",
+   "ts": "2026-12-27T22:38:12.020042+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "לפגוע באיראן \"בתוך דקות\": האם ישראל זקוקה לחיל הטילים של ליברמן?",
+   "link": "https://www.haaretz.co.il/news/security/2026-12-27/ty-article/.premium/000001a2-a240-da8c-a9e3-fafe97ef0000",
+   "prominence": 5,
+   "rank": 3
+  },
+  {
+   "id": "c22c21e05ccd2d50",
+   "ts": "2026-12-27T22:38:12.020042+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "דו\"ח סודי: חיל האוויר האמריקאי יצא לא מוכן למלחמה מול איראן",
+   "link": "https://www.haaretz.co.il/news/world/america/2026-12-27/ty-article/.premium/000001a2-b84b-dec4-a3a3-bd5bf1fe0000",
+   "prominence": 5,
+   "rank": 4
   }
  ],
  "items": [
+  {
+   "id": "69388347230b6992",
+   "ts": "2026-12-27T22:38:12.020042+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "חשיפת חדשות 12 ארה\"ב לאיראן במכתב סודי: \"מו\"מ ישיר למניעת הסלמה\" המסר החשאי שהגיע לידי חדשות 12 חושף דרישה למגעים ישירים תוך ימים ללא מתווכים, סירוב קטארי - ואיש עסקים הודי שעורר חשד עמית סגל, ברק רביד |",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-96f81d51b88b2a1033.htm",
+   "prominence": 10,
+   "rank": 1
+  },
   {
    "id": "0d1c5ca53323bcab",
    "ts": "2026-12-24T05:26:56.444687+03:00",
@@ -3810,6 +3883,60 @@
    "rank": 7
   },
   {
+   "id": "ed581ab58e1f6956",
+   "ts": "2026-12-27T22:38:12.020042+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "לפגוע באיראן \"בתוך דקות\": האם ישראל זקוקה לחיל הטילים של ליברמן?",
+   "link": "https://www.haaretz.co.il/news/security/2026-12-27/ty-article/.premium/000001a2-a240-da8c-a9e3-fafe97ef0000",
+   "prominence": 5,
+   "rank": 3
+  },
+  {
+   "id": "c22c21e05ccd2d50",
+   "ts": "2026-12-27T22:38:12.020042+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "דו\"ח סודי: חיל האוויר האמריקאי יצא לא מוכן למלחמה מול איראן",
+   "link": "https://www.haaretz.co.il/news/world/america/2026-12-27/ty-article/.premium/000001a2-b84b-dec4-a3a3-bd5bf1fe0000",
+   "prominence": 5,
+   "rank": 4
+  },
+  {
+   "id": "68f89edc9a6dd348",
+   "ts": "2026-12-27T22:38:12.020042+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "דיווח הדוח הסודי חושף: כך הופתע חיל האוויר האמריקני באיראן",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-ec1b16d0668b2a1033.htm",
+   "prominence": 1,
+   "rank": 11
+  },
+  {
    "id": "d9c225ac2f3177ca",
    "ts": "2026-12-26T05:54:32.000185+03:00",
    "source": "haaretz",
@@ -5410,78 +5537,6 @@
    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-11-05/ty-article/.premium/000001a1-a844-d041-a5f9-ed653e050000",
    "prominence": 5,
    "rank": 2
-  },
-  {
-   "id": "f7b1376ff1145f52",
-   "ts": "2026-11-05T02:34:56.927489+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "ואנס: הפסדנו בגלל המלחמה באיראן; טראמפ: היה שווה את זה",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-09e459ebb37a1a1026.htm",
-   "prominence": 1,
-   "rank": 13
-  },
-  {
-   "id": "b01d37b1aa4d175d",
-   "ts": "2026-11-04T12:01:30.633184+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "טראמפ: מוכן לקבל את התוצאות, למלחמה באיראן היה חלק בהפסדי הרפובליקאים",
-   "link": "https://www.haaretz.co.il/news/world/america/2026-11-04/ty-article/.premium/000001a1-a51c-d5c5-ade1-bd7f55120000",
-   "prominence": 5,
-   "rank": 2
-  },
-  {
-   "id": "23c6c82d83172303",
-   "ts": "2026-11-04T04:15:59.620613+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "דיווח ישראל הזהירה את ארה\"ב: איראן מתכננת להשתמש בנשק כימי",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-acc6a1a2e82a1a1026.htm",
-   "prominence": 1,
-   "rank": 11
-  },
-  {
-   "id": "791e57665538b412",
-   "ts": "2026-11-03T18:00:07.026821+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "לפני 13 דקות דיווח באיראן: משמרות המהפכה האיראניים שיגרו טיל לעבר מסוק של צבא ארה\"ב במצר הורמוז- והוא התחמק",
-   "link": "https://www.mako.co.il/news-shorts/2026-m11_w01/shorts-1b29eddddd1a1a1026.htm",
-   "prominence": 1,
-   "rank": 14
   }
  ]
 }
