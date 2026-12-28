@@ -1,64 +1,62 @@
 {
- "generated": "2026-12-28T09:03:45.327029+03:00",
- "last_24h_total": 573,
+ "generated": "2026-12-28T19:22:20.583477+03:00",
+ "last_24h_total": 425,
  "per_target": {
-  "איראן": 416,
-  "בינה מלאכותית": 157
+  "איראן": 314,
+  "בינה מלאכותית": 111
  },
  "per_source": {
-  "YNET": 59,
-  "מעריב": 45,
-  "כאן 11": 41,
-  "כיכר השבת": 34,
-  "TheMarker": 30,
-  "Tasnim": 30,
-  "ערוץ 7": 25,
-  "C14": 24,
-  "הארץ": 23,
-  "היום": 21,
-  "זמן ישראל": 17,
-  "Vietnam.vn": 16,
-  "גלובס": 15,
-  "OrcaRouter": 14,
-  "ynet": 14,
-  "אתר החדשות דבר": 12,
+  "YNET": 39,
+  "כאן 11": 31,
+  "מעריב": 30,
+  "Tasnim": 26,
+  "כיכר השבת": 22,
+  "TheMarker": 20,
+  "הארץ": 17,
+  "C14": 17,
+  "ערוץ 7": 13,
+  "היום": 12,
+  "גלובס": 12,
+  "זמן ישראל": 12,
+  "ynet": 11,
   "מקור ראשון": 11,
-  "i24NEWS": 10,
-  "ביזפורטל": 10,
+  "i24NEWS": 11,
+  "OrcaRouter": 11,
+  "Vietnam.vn": 9,
   "N12": 8,
   "וואלה": 8,
-  "www.inss.org.il": 8,
-  "סרוגים": 8,
-  "Hayadan": 7,
-  "mako": 6,
-  "אמס": 6,
+  "אתר החדשות דבר": 8,
+  "JDN": 7,
+  "סרוגים": 7,
+  "ביזפורטל": 7,
+  "www.inss.org.il": 6,
   "Israel Defense": 6,
+  "Hayadan": 6,
   "עמית סגל (טלגרם)": 6,
-  "כיפה": 5,
-  "JDN": 5,
-  "בחדרי חרדים": 4,
+  "mako": 5,
+  "אמס": 5,
+  "הידברות": 5,
   "Google News (כל האתרים)": 4,
-  "המכון הישראלי לדמוקרטיה": 4,
-  "חב״ד און ליין": 4,
   "פאנדר": 4,
-  "שווים": 4,
-  "Investing.com": 3,
-  "המחדש": 3,
-  "אנשים ומחשבים": 3,
+  "בחדרי חרדים": 3,
   "Microsoft": 3,
-  "הידברות": 3,
-  "פורטל נס ציונה שלי": 2,
-  "כל העיר ירושלים": 2,
-  "כלכליסט": 2,
+  "המכון הישראלי לדמוקרטיה": 3,
+  "אנשים ומחשבים": 3,
+  "חב״ד און ליין": 3,
+  "שווים": 3,
+  "כיפה": 2,
   "רשת 13": 2,
-  "המרכז הירושלמי לענייני חוץ וביטחון": 1,
-  "GOV.IL": 1
+  "המחדש": 2,
+  "Investing.com": 2,
+  "עניין מרכזי": 1,
+  "BE106": 1,
+  "HWzone": 1
  },
  "per_lean": {
-  "שמאל": 191,
-  "אחר": 183,
-  "ימין": 108,
-  "מרכז": 91
+  "שמאל": 141,
+  "אחר": 138,
+  "ימין": 81,
+  "מרכז": 65
  },
  "leads": [
   {
@@ -78,24 +76,6 @@
    "link": "https://www.mako.co.il/news-world/2026_q4/Article-96f81d51b88b2a1033.htm",
    "prominence": 10,
    "rank": 1
-  },
-  {
-   "id": "fa708945b9b7c0df",
-   "ts": "2026-12-27T17:27:04.767734+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 19,
-   "lean": "left",
-   "title": "נחשף ב-N12 נחשף ב-N12 הימר שעות לפני התקיפה באיראן: אישום נגד רס\"ן במילואים הקצין בחיל האוויר נאשם במרמה והפרת אמונים, הפרקליטות מבקשת לחלט את זכייתו",
-   "link": "https://www.mako.co.il/news-law/2026_q4/Article-1883ad0db97b2a1033.htm",
-   "prominence": 5,
-   "rank": 2
   },
   {
    "id": "ed581ab58e1f6956",
@@ -150,6 +130,24 @@
    "link": "https://www.haaretz.co.il/news/security/2026-12-27/ty-article/.premium/000001a2-a240-da8c-a9e3-fafe97ef0000",
    "prominence": 5,
    "rank": 4
+  },
+  {
+   "id": "2244b0dbf238cb00",
+   "ts": "2026-12-28T19:22:13.020587+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "המלחמה שאיראן מנהלת נגדנו בלי לשגר טיל אחד פרופ' מורן ירחי",
+   "link": "https://www.mako.co.il/news-columns/2026_q4/Article-37cea187b2db2a1033.htm",
+   "prominence": 5,
+   "rank": 5
   }
  ],
  "items": [
@@ -1214,6 +1212,24 @@
    "link": "https://www.mako.co.il/news-military/2026_q3/Article-e9c87d19263f0a1027.htm",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "2244b0dbf238cb00",
+   "ts": "2026-12-28T19:22:13.020587+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "המלחמה שאיראן מנהלת נגדנו בלי לשגר טיל אחד פרופ' מורן ירחי",
+   "link": "https://www.mako.co.il/news-columns/2026_q4/Article-37cea187b2db2a1033.htm",
+   "prominence": 5,
+   "rank": 5
   },
   {
    "id": "fa708945b9b7c0df",
@@ -5534,24 +5550,6 @@
    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-11-07/ty-article/.premium/000001a1-b7a8-deb0-a9b5-ffab12110000",
    "prominence": 5,
    "rank": 5
-  },
-  {
-   "id": "26c0cf82a1a44adb",
-   "ts": "2026-11-07T19:20:45.977226+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "דיווח המתווה החדש לסיום המלחמה עם איראן נחשף",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-c2bf049d9d5b1a1027.htm",
-   "prominence": 1,
-   "rank": 16
   }
  ]
 }
