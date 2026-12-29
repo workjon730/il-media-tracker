@@ -1,58 +1,58 @@
 {
- "generated": "2026-12-29T20:08:36.994522+03:00",
- "last_24h_total": 205,
+ "generated": "2026-12-30T02:27:30.425470+03:00",
+ "last_24h_total": 341,
  "per_target": {
-  "איראן": 107,
-  "בינה מלאכותית": 98
+  "איראן": 212,
+  "בינה מלאכותית": 129
  },
  "per_source": {
-  "כאן 11": 15,
-  "OrcaRouter": 14,
-  "C14": 13,
-  "Tasnim": 13,
-  "בחדרי חרדים": 11,
-  "מעריב": 10,
-  "ביזפורטל": 9,
-  "Vietnam.vn": 7,
-  "TheMarker": 6,
-  "מקור ראשון": 6,
-  "כיכר השבת": 6,
-  "הידברות": 6,
-  "YNET": 6,
-  "וואלה": 5,
-  "פאנדר": 5,
-  "גלובס": 5,
-  "היום": 5,
-  "אמס": 5,
-  "ynet": 4,
+  "Tasnim": 25,
+  "כאן 11": 24,
+  "C14": 23,
+  "מעריב": 22,
+  "בחדרי חרדים": 16,
+  "OrcaRouter": 15,
+  "הארץ": 13,
+  "ביזפורטל": 11,
+  "Ynet": 11,
+  "הידברות": 11,
+  "TheMarker": 10,
+  "מקור ראשון": 10,
+  "כיכר השבת": 10,
+  "היום": 10,
+  "Vietnam.vn": 9,
+  "אמס": 9,
+  "ynet": 8,
+  "וואלה": 8,
+  "YNET": 8,
+  "גלובס": 7,
+  "זמן ישראל": 7,
+  "פאנדר": 6,
+  "חב״ד און ליין": 6,
+  "Israel Defense": 6,
+  "ערוץ 7": 6,
+  "סרוגים": 6,
+  "نورنیوز": 6,
+  "N12": 5,
+  "Hayadan": 5,
   "i24NEWS": 4,
-  "Hayadan": 4,
-  "חב״ד און ליין": 4,
-  "Israel Defense": 4,
-  "הארץ": 4,
-  "N12": 3,
-  "המכון הישראלי לדמוקרטיה": 3,
-  "שווים": 3,
-  "Ynet": 3,
-  "ערוץ 7": 3,
-  "סרוגים": 3,
-  "זמן ישראל": 3,
+  "המכון הישראלי לדמוקרטיה": 4,
+  "שווים": 4,
+  "www.inss.org.il": 3,
   "Microsoft": 2,
-  "نورنیوز": 2,
-  "www.inss.org.il": 2,
+  "Google News (כל האתרים)": 2,
+  "המחדש": 2,
+  "כלכליסט": 2,
+  "Techtime": 2,
   "Investing.com": 1,
   "mako": 1,
-  "Google News (כל האתרים)": 1,
-  "המחדש": 1,
-  "אתר החדשות דבר": 1,
-  "כלכליסט": 1,
-  "Techtime": 1
+  "אתר החדשות דבר": 1
  },
  "per_lean": {
-  "אחר": 95,
-  "שמאל": 44,
-  "ימין": 42,
-  "מרכז": 24
+  "אחר": 149,
+  "שמאל": 77,
+  "ימין": 72,
+  "מרכז": 43
  },
  "leads": [
   {
@@ -90,6 +90,60 @@
    "link": "https://www.mako.co.il/news-world/2026_q4/Article-048453e0a21c2a1033.htm",
    "prominence": 5,
    "rank": 2
+  },
+  {
+   "id": "c2b4c57a65f897d1",
+   "ts": "2026-12-30T02:27:21.459114+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "תחקיר ניו יורק טיימס: ארה\"ב לא הכינה את צבאה כראוי לפני המלחמה באיראן",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/000001a2-c382-d02c-affb-ef865fa80000",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
+   "id": "283753bce5103512",
+   "ts": "2026-12-30T02:27:21.459114+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "הכשלים נחשפים: \"חיילים גילו על המלחמה ברשתות החברתיות\" תחקיר הניו יורק טיימס מגלה שורה של ליקויים בהיערכות האמריקנית למלחמה באיראן",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-8df897e5363c2a1034.htm",
+   "prominence": 5,
+   "rank": 3
+  },
+  {
+   "id": "ed39cf7ebd35b7b9",
+   "ts": "2026-12-30T02:27:21.459114+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 14,
+   "lean": "left",
+   "title": "מקורות: טראמפ עודכן במודיעין ישראלי, לפיו קובה קיבלה כטב\"מים מאיראן",
+   "link": "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article/000001a2-c3e6-df74-a3ff-dfe623550000",
+   "prominence": 3,
+   "rank": 10
   }
  ],
  "items": [
@@ -1172,6 +1226,24 @@
    "link": "https://www.mako.co.il/news-military/2026_q3/Article-e9c87d19263f0a1027.htm",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "283753bce5103512",
+   "ts": "2026-12-30T02:27:21.459114+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "הכשלים נחשפים: \"חיילים גילו על המלחמה ברשתות החברתיות\" תחקיר הניו יורק טיימס מגלה שורה של ליקויים בהיערכות האמריקנית למלחמה באיראן",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-8df897e5363c2a1034.htm",
+   "prominence": 5,
+   "rank": 3
   },
   {
    "id": "d8aa30c3b2abd147",
@@ -3892,6 +3964,24 @@
    "rank": 7
   },
   {
+   "id": "c2b4c57a65f897d1",
+   "ts": "2026-12-30T02:27:21.459114+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "תחקיר ניו יורק טיימס: ארה\"ב לא הכינה את צבאה כראוי לפני המלחמה באיראן",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/000001a2-c382-d02c-affb-ef865fa80000",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
    "id": "d13a18afcb4fb478",
    "ts": "2026-12-28T09:03:25.777634+03:00",
    "source": "n12",
@@ -5456,42 +5546,6 @@
    "link": "https://www.mako.co.il/news-shorts/2026-m11_w02/shorts-0e1bbe17252c1a1027.htm",
    "prominence": 1,
    "rank": 13
-  },
-  {
-   "id": "d91a5483b3b1bebc",
-   "ts": "2026-11-09T09:07:19.227928+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "לפני 23 דקות הסלידה של טראמפ מישראל, אזהרת הרטמכ\"ל והמו\"מ עם איראן - אלו הן כותרות הבוקר",
-   "link": "https://www.mako.co.il/news-shorts/2026-m11_w02/shorts-3f58e8ac2deb1a1026.htm",
-   "prominence": 1,
-   "rank": 13
-  },
-  {
-   "id": "5cb27c975fab1c0d",
-   "ts": "2026-11-09T02:38:54.528043+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "הדיווחים וההצהרות שחושפים: כך איראן נערכת למלחמה",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-efbf0239e3ab1a1026.htm",
-   "prominence": 1,
-   "rank": 12
   }
  ]
 }
