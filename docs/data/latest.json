@@ -1,71 +1,90 @@
 {
- "generated": "2026-12-30T17:06:01.496254+03:00",
- "last_24h_total": 536,
+ "generated": "2026-12-30T23:44:31.078929+03:00",
+ "last_24h_total": 549,
  "per_target": {
-  "איראן": 407,
-  "בינה מלאכותית": 129
+  "איראן": 413,
+  "בינה מלאכותית": 136
  },
  "per_source": {
-  "Tasnim": 47,
-  "מעריב": 45,
-  "C14": 31,
-  "כאן 11": 29,
-  "הארץ": 28,
-  "Ynet": 27,
-  "בחדרי חרדים": 23,
-  "היום": 21,
-  "הידברות": 19,
-  "אמס": 18,
-  "מקור ראשון": 17,
-  "כיכר השבת": 15,
-  "וואלה": 14,
+  "מעריב": 47,
+  "Tasnim": 41,
+  "הארץ": 37,
+  "Ynet": 32,
+  "כאן 11": 28,
+  "היום": 25,
+  "C14": 22,
+  "אמס": 19,
+  "TheMarker": 18,
+  "בחדרי חרדים": 18,
+  "וואלה": 18,
+  "מקור ראשון": 18,
+  "הידברות": 16,
   "סרוגים": 14,
-  "זמן ישראל": 14,
-  "TheMarker": 14,
+  "כיכר השבת": 14,
+  "זמן ישראל": 13,
   "ערוץ 7": 13,
+  "ynet": 12,
+  "N12": 12,
   "גלובס": 12,
   "Vietnam.vn": 12,
   "Israel Defense": 11,
-  "YNET": 11,
-  "نورنیوز": 11,
-  "ynet": 10,
-  "ביזפורטל": 10,
-  "N12": 8,
-  "חב״ד און ליין": 7,
-  "www.inss.org.il": 5,
-  "Google News (כל האתרים)": 4,
-  "i24NEWS": 4,
+  "نورنیوز": 10,
+  "ביזפורטל": 9,
+  "YNET": 6,
+  "חב״ד און ליין": 5,
+  "Google News (כל האתרים)": 5,
+  "www.inss.org.il": 4,
   "Techtime": 4,
   "Hayadan": 4,
   "OrcaRouter": 4,
   "המכון הישראלי לדמוקרטיה": 4,
-  "כלכליסט": 3,
-  "שווים": 3,
+  "i24NEWS": 4,
+  "mako": 4,
+  "103FM": 4,
+  "כיפה": 4,
+  "רשת 13": 4,
   "פאנדר": 3,
-  "mako": 2,
   "המחדש": 2,
-  "103FM": 2,
-  "רשת 13": 2,
-  "אתר החדשות דבר": 1,
-  "Investing.com": 1,
-  "כיפה": 1,
-  "JDN": 1,
+  "כלכליסט": 2,
+  "שווים": 2,
+  "Investing.com": 2,
+  "JDN": 2,
+  "אונו News": 2,
+  "עמית סגל (טלגרם)": 2,
   "شبكة يافا الإخبارية": 1,
-  "אונו News": 1,
   "GOV.IL": 1,
   "חרדים10": 1,
-  "עמית סגל (טלגרם)": 1
+  "אייס": 1,
+  "אפוק": 1
  },
  "per_lean": {
-  "אחר": 218,
-  "שמאל": 118,
-  "ימין": 116,
-  "מרכז": 84
+  "אחר": 212,
+  "שמאל": 139,
+  "ימין": 105,
+  "מרכז": 93
  },
  "leads": [
   {
-   "id": "cab83575519fd932",
-   "ts": "2026-12-29T20:08:30.654974+03:00",
+   "id": "4712e5f080fd720e",
+   "ts": "2026-12-30T23:44:23.759606+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 18,
+   "lean": "left",
+   "title": "מתחזקת ההערכה שארה\"ב עשויה לתקוף באיראן, כוננות גבוהה בישראל",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/.highlight/000001a2-c839-d295-a7ef-def95ea50000",
+   "prominence": 10,
+   "rank": 1
+  },
+  {
+   "id": "1545c54b5ce3eb9d",
+   "ts": "2026-12-30T23:44:23.759606+03:00",
    "source": "n12",
    "source_display": "N12",
    "sub_source": "",
@@ -76,28 +95,10 @@
    ],
    "score": 21,
    "lean": "left",
-   "title": "פרסום ראשון ראש המל\"ל ייפגש עם ואנס. טראמפ שוקל לתקוף באיראן בקרוב טראמפ עדיין שוקל לתקוף באיראן בקרוב. ניצן אלון יגיע לפגישה באוהיו אצל סגן הנשיא עם משלחת של בכירים במערכת הביטחון ברק רביד |",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-48617774622c2a1034.htm",
+   "title": "הגוף החדש שיוקם - למקרה של מלחמה עם איראן | חשיפה במקביל - דריכות מוגברת בישראל, בכיר אמריקני: הנשיא טראמפ יכנס הערב דיון עם יועציו הבכירים בנושא איראן ניצן שפירא, ברק רביד |",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-4e7faec4228c2a1034.htm",
    "prominence": 10,
    "rank": 1
-  },
-  {
-   "id": "d8aa30c3b2abd147",
-   "ts": "2026-12-29T20:08:30.654974+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 19,
-   "lean": "left",
-   "title": "תסיסה באיראן אחרי המכתב הסודי: \"הכשרת קרקע למבצע\"",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-048453e0a21c2a1033.htm",
-   "prominence": 5,
-   "rank": 2
   },
   {
    "id": "c2b4c57a65f897d1",
@@ -172,6 +173,42 @@
    "rank": 2
   },
   {
+   "id": "b53d8d73052d2b8b",
+   "ts": "2026-12-30T23:44:23.759606+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "בין התקיפה בקובה לעימות עם איראן | אסתר סולומון",
+   "link": "https://www.haaretz.co.il/opinions/2026-12-30/ty-article-opinion/.premium/000001a2-c7d3-dc56-a5ef-d7f3f9a50000",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
+   "id": "8b19d04b1cb9f53d",
+   "ts": "2026-12-30T23:44:23.759606+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "מקורות ל CBS: טראמפ יכנס הלילה את הקבינט לדיון על איראן",
+   "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c899-def8-a1aa-ff9b24650000",
+   "prominence": 5,
+   "rank": 3
+  },
+  {
    "id": "ed39cf7ebd35b7b9",
    "ts": "2026-12-30T02:27:21.459114+03:00",
    "source": "haaretz",
@@ -206,9 +243,45 @@
    "link": "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article/000001a2-c3e6-df74-a3ff-dfe623550000",
    "prominence": 3,
    "rank": 10
+  },
+  {
+   "id": "1b50caa2b89ae713",
+   "ts": "2026-12-30T23:44:23.759606+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 14,
+   "lean": "left",
+   "title": "22:16 מקורות ל CBS: טראמפ יכנס היום את הקבינט לדיון על איראן",
+   "link": "https://www.haaretz.co.il/news/dailynews/2026-12-30/ty-article-live/000001a2-c3d4-df37-aff6-dbf6e7740000?liveBlogItemId=1319379137",
+   "prominence": 3,
+   "rank": 9
   }
  ],
  "items": [
+  {
+   "id": "1545c54b5ce3eb9d",
+   "ts": "2026-12-30T23:44:23.759606+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "הגוף החדש שיוקם - למקרה של מלחמה עם איראן | חשיפה במקביל - דריכות מוגברת בישראל, בכיר אמריקני: הנשיא טראמפ יכנס הערב דיון עם יועציו הבכירים בנושא איראן ניצן שפירא, ברק רביד |",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-4e7faec4228c2a1034.htm",
+   "prominence": 10,
+   "rank": 1
+  },
   {
    "id": "cab83575519fd932",
    "ts": "2026-12-29T20:08:30.654974+03:00",
@@ -3144,6 +3217,24 @@
    "rank": 2
   },
   {
+   "id": "4712e5f080fd720e",
+   "ts": "2026-12-30T23:44:23.759606+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 18,
+   "lean": "left",
+   "title": "מתחזקת ההערכה שארה\"ב עשויה לתקוף באיראן, כוננות גבוהה בישראל",
+   "link": "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/.highlight/000001a2-c839-d295-a7ef-def95ea50000",
+   "prominence": 10,
+   "rank": 1
+  },
+  {
    "id": "8605e889048c80d0",
    "ts": "2026-12-21T17:56:25.752770+03:00",
    "source": "haaretz",
@@ -4042,6 +4133,78 @@
    "link": "https://www.mako.co.il/news-world/2026_q4/liveblog-3c98b813de5f0a1027.htm",
    "prominence": 3,
    "rank": 7
+  },
+  {
+   "id": "b53d8d73052d2b8b",
+   "ts": "2026-12-30T23:44:23.759606+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "בין התקיפה בקובה לעימות עם איראן | אסתר סולומון",
+   "link": "https://www.haaretz.co.il/opinions/2026-12-30/ty-article-opinion/.premium/000001a2-c7d3-dc56-a5ef-d7f3f9a50000",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
+   "id": "8b19d04b1cb9f53d",
+   "ts": "2026-12-30T23:44:23.759606+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "מקורות ל CBS: טראמפ יכנס הלילה את הקבינט לדיון על איראן",
+   "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c899-def8-a1aa-ff9b24650000",
+   "prominence": 5,
+   "rank": 3
+  },
+  {
+   "id": "9a70f33805a2f7b3",
+   "ts": "2026-12-30T23:44:23.759606+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "לפני 8 דקות דריכות גבוהה מאוד בישראל לקראת תקיפה באיראן: ניר דבורי מסביר",
+   "link": "https://www.mako.co.il/news-shorts/2026-m12_w05/shorts-28da3f32f18c2a1033.htm",
+   "prominence": 1,
+   "rank": 13
+  },
+  {
+   "id": "9ac9bf6880d4f130",
+   "ts": "2026-12-30T23:44:23.759606+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "לפני 18 דקות בכיר אמריקני: טראמפ יכנס הערב דיון עם יועציו הבכירים בנושא איראן",
+   "link": "https://www.mako.co.il/news-shorts/2026-m12_w05/shorts-748cc4fea98c2a1033.htm",
+   "prominence": 1,
+   "rank": 15
   },
   {
    "id": "fb666e1e082a5809",
@@ -5498,114 +5661,6 @@
    "lean": "left",
    "title": "חשיפה שוב עימות בצמרת: המחלוקת בין נתניהו לזמיר סביב איראן",
    "link": "https://www.mako.co.il/news-military/2026_q4/Article-7131482da96c1a1027.htm",
-   "prominence": 1,
-   "rank": 15
-  },
-  {
-   "id": "cca11b96d978768e",
-   "ts": "2026-11-11T08:58:38.200365+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "עכשיו מהמתיחות בין ארה\"ב לאיראן ועד הכנסת הסיוע ההומניטרי לעזה: אלו הן כותרות הבוקר",
-   "link": "https://www.mako.co.il/news-shorts/2026-m11_w02/shorts-068a1f44329c1a1026.htm",
-   "prominence": 1,
-   "rank": 17
-  },
-  {
-   "id": "faf984fe847f1fcc",
-   "ts": "2026-11-11T08:58:38.200365+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "לפני 37 דקות עם חצי טון חומר נפץ: רפאל חושפת את טיל השיוט \"סופר אייס\" - שיכול להגיע עד איראן",
-   "link": "https://www.mako.co.il/news-shorts/2026-m11_w02/shorts-8847cb738e8c1a1027.htm",
-   "prominence": 1,
-   "rank": 19
-  },
-  {
-   "id": "196257620fc386c1",
-   "ts": "2026-11-10T20:41:38.187625+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "האפשרות לתקיפה נוספת באיראן: תמונת מצב",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-8008c9e7605c1a1027.htm",
-   "prominence": 1,
-   "rank": 15
-  },
-  {
-   "id": "63bc17cde2513915",
-   "ts": "2026-11-10T20:41:38.187625+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "לפני 31 דקות החשש בעיראק: מלחמה בין ארה\"ב לאיראן תוביל לפלישה קרקעית",
-   "link": "https://www.mako.co.il/news-shorts/2026-m11_w02/shorts-fb08bbfd166c1a1027.htm",
-   "prominence": 1,
-   "rank": 19
-  },
-  {
-   "id": "86e2a43e226bb0c4",
-   "ts": "2026-11-10T12:39:31.023259+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "גם אם המשטר באיראן יקרוס מחר, עתיד ישראל יוכרע ברמאללה",
-   "link": "https://www.haaretz.co.il/opinions/2026-11-09/ty-article-opinion/.premium/000001a1-c12a-dd2c-a3b7-f56ed2860000",
-   "prominence": 5,
-   "rank": 4
-  },
-  {
-   "id": "361fdf06a39bfacd",
-   "ts": "2026-11-10T12:39:31.023259+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "דיווח מחוץ למזרח התיכון: איראן מאיימת על יעדים באירופה",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-0a90c0c6004c1a1026.htm",
    "prominence": 1,
    "rank": 15
   }
