@@ -1,58 +1,66 @@
 {
- "generated": "2026-12-30T09:01:46.826642+03:00",
- "last_24h_total": 438,
+ "generated": "2026-12-30T17:06:01.496254+03:00",
+ "last_24h_total": 536,
  "per_target": {
-  "איראן": 310,
-  "בינה מלאכותית": 128
+  "איראן": 407,
+  "בינה מלאכותית": 129
  },
  "per_source": {
-  "Tasnim": 37,
-  "מעריב": 33,
+  "Tasnim": 47,
+  "מעריב": 45,
+  "C14": 31,
   "כאן 11": 29,
-  "C14": 28,
-  "הארץ": 21,
-  "בחדרי חרדים": 20,
-  "Ynet": 20,
-  "הידברות": 16,
-  "היום": 15,
-  "מקור ראשון": 13,
-  "כיכר השבת": 13,
-  "אמס": 13,
-  "TheMarker": 12,
+  "הארץ": 28,
+  "Ynet": 27,
+  "בחדרי חרדים": 23,
+  "היום": 21,
+  "הידברות": 19,
+  "אמס": 18,
+  "מקור ראשון": 17,
+  "כיכר השבת": 15,
+  "וואלה": 14,
+  "סרוגים": 14,
+  "זמן ישראל": 14,
+  "TheMarker": 14,
+  "ערוץ 7": 13,
+  "גלובס": 12,
   "Vietnam.vn": 12,
-  "זמן ישראל": 11,
+  "Israel Defense": 11,
+  "YNET": 11,
+  "نورنیوز": 11,
   "ynet": 10,
-  "וואלה": 10,
   "ביזפורטל": 10,
-  "YNET": 10,
-  "نورنیوز": 10,
-  "ערוץ 7": 9,
-  "סרוגים": 9,
-  "OrcaRouter": 8,
-  "גלובס": 8,
-  "Israel Defense": 8,
+  "N12": 8,
   "חב״ד און ליין": 7,
-  "N12": 6,
-  "פאנדר": 5,
-  "המכון הישראלי לדמוקרטיה": 4,
-  "Hayadan": 4,
-  "שווים": 4,
+  "www.inss.org.il": 5,
+  "Google News (כל האתרים)": 4,
   "i24NEWS": 4,
-  "www.inss.org.il": 4,
-  "Google News (כל האתרים)": 3,
+  "Techtime": 4,
+  "Hayadan": 4,
+  "OrcaRouter": 4,
+  "המכון הישראלי לדמוקרטיה": 4,
   "כלכליסט": 3,
-  "Techtime": 3,
+  "שווים": 3,
+  "פאנדר": 3,
+  "mako": 2,
   "המחדש": 2,
-  "Microsoft": 1,
-  "mako": 1,
+  "103FM": 2,
+  "רשת 13": 2,
   "אתר החדשות דבר": 1,
-  "Investing.com": 1
+  "Investing.com": 1,
+  "כיפה": 1,
+  "JDN": 1,
+  "شبكة يافا الإخبارية": 1,
+  "אונו News": 1,
+  "GOV.IL": 1,
+  "חרדים10": 1,
+  "עמית סגל (טלגרם)": 1
  },
  "per_lean": {
-  "אחר": 185,
-  "שמאל": 99,
-  "ימין": 94,
-  "מרכז": 60
+  "אחר": 218,
+  "שמאל": 118,
+  "ימין": 116,
+  "מרכז": 84
  },
  "leads": [
   {
@@ -126,6 +134,42 @@
    "link": "https://www.mako.co.il/news-world/2026_q4/Article-8df897e5363c2a1034.htm",
    "prominence": 5,
    "rank": 3
+  },
+  {
+   "id": "fb666e1e082a5809",
+   "ts": "2026-12-30T17:05:55.080823+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "איראן: ישראל אחראית להתנקשות החודש במומחה לנשק כימי בטהראן",
+   "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c6c7-d077-adbe-d7e780cc0000",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
+   "id": "1ae468279e2c5c00",
+   "ts": "2026-12-30T17:05:55.080823+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "פרטים חדשים פרטים חדשים \"איש המפתח בתוכנית\": איראן חשפה את זהות המדען שחוסל בטהראן מאשימים לראשונה את ישראל, וחושפים: \"הנהג\" הוא בעצם בכיר נוסף 15:21 אסף רוזנצוייג, ספיר ליפקין",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-f38f27a1fb6c2a1034.htm",
+   "prominence": 5,
+   "rank": 2
   },
   {
    "id": "ed39cf7ebd35b7b9",
@@ -1244,6 +1288,24 @@
    "link": "https://www.mako.co.il/news-military/2026_q3/Article-e9c87d19263f0a1027.htm",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "1ae468279e2c5c00",
+   "ts": "2026-12-30T17:05:55.080823+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "פרטים חדשים פרטים חדשים \"איש המפתח בתוכנית\": איראן חשפה את זהות המדען שחוסל בטהראן מאשימים לראשונה את ישראל, וחושפים: \"הנהג\" הוא בעצם בכיר נוסף 15:21 אסף רוזנצוייג, ספיר ליפקין",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-f38f27a1fb6c2a1034.htm",
+   "prominence": 5,
+   "rank": 2
   },
   {
    "id": "283753bce5103512",
@@ -3982,6 +4044,24 @@
    "rank": 7
   },
   {
+   "id": "fb666e1e082a5809",
+   "ts": "2026-12-30T17:05:55.080823+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "איראן: ישראל אחראית להתנקשות החודש במומחה לנשק כימי בטהראן",
+   "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c6c7-d077-adbe-d7e780cc0000",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
    "id": "02952d28f6ca3330",
    "ts": "2026-12-30T09:01:39.642331+03:00",
    "source": "n12",
@@ -5528,42 +5608,6 @@
    "link": "https://www.mako.co.il/news-world/2026_q4/Article-0a90c0c6004c1a1026.htm",
    "prominence": 1,
    "rank": 15
-  },
-  {
-   "id": "8d53534d3380e79a",
-   "ts": "2026-11-10T04:26:51.151634+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "טראמפ: נראה שפעולה צבאית באיראן אינה נחוצה, יש הזדמנות לסיום העימות",
-   "link": "https://www.haaretz.co.il/news/politics/2026-11-09/ty-article/000001a1-c24e-df80-a9e3-e6fe47620000",
-   "prominence": 5,
-   "rank": 2
-  },
-  {
-   "id": "265aa545769f18f2",
-   "ts": "2026-11-10T04:26:51.151634+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "מכיוון לא צפוי: צרפת במתקפה חריפה על איראן",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-714ef425431c1a1026.htm",
-   "prominence": 1,
-   "rank": 11
   }
  ]
 }
