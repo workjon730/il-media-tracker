@@ -1,69 +1,67 @@
 {
- "generated": "2026-12-31T12:17:08.953196+03:00",
- "last_24h_total": 570,
+ "generated": "2026-12-31T20:50:31.572849+03:00",
+ "last_24h_total": 575,
  "per_target": {
   "איראן": 425,
-  "בינה מלאכותית": 145
+  "בינה מלאכותית": 150
  },
  "per_source": {
-  "הארץ": 49,
-  "מעריב": 43,
-  "Ynet": 35,
-  "היום": 30,
-  "Tasnim": 30,
-  "אמס": 26,
-  "כאן 11": 24,
+  "הארץ": 50,
+  "Ynet": 41,
+  "מעריב": 38,
+  "היום": 31,
+  "אמס": 28,
+  "כאן 11": 25,
+  "Tasnim": 23,
   "וואלה": 22,
+  "כיכר השבת": 21,
   "TheMarker": 20,
-  "N12": 18,
-  "מקור ראשון": 17,
-  "סרוגים": 17,
-  "כיכר השבת": 17,
-  "גלובס": 15,
-  "ערוץ 7": 14,
+  "N12": 20,
+  "סרוגים": 18,
+  "ערוץ 7": 15,
   "בחדרי חרדים": 14,
-  "רשת 13": 13,
-  "ynet": 12,
+  "גלובס": 14,
+  "מקור ראשון": 14,
+  "רשת 13": 14,
+  "ynet": 13,
   "הידברות": 12,
+  "כיפה": 11,
   "Vietnam.vn": 11,
-  "ביזפורטל": 10,
   "mako": 9,
-  "כיפה": 9,
+  "i24NEWS": 9,
   "C14": 9,
-  "Israel Defense": 9,
-  "i24NEWS": 8,
-  "זמן ישראל": 7,
-  "Google News (כל האתרים)": 7,
-  "103FM": 5,
-  "Hayadan": 5,
-  "www.inss.org.il": 4,
+  "Google News (כל האתרים)": 8,
+  "ביזפורטל": 8,
+  "Israel Defense": 7,
+  "זמן ישראל": 6,
+  "המחדש": 6,
+  "Hayadan": 6,
+  "פאנדר": 5,
+  "103FM": 4,
   "אונו News": 4,
   "Techtime": 4,
   "OrcaRouter": 4,
   "המכון הישראלי לדמוקרטיה": 4,
   "עמית סגל (טלגרם)": 4,
+  "www.inss.org.il": 3,
   "JDN": 3,
-  "YNET": 3,
-  "نورنیوز": 3,
-  "המחדש": 3,
-  "פאנדר": 3,
-  "חרדים10": 2,
+  "نورنیوز": 2,
+  "YNET": 2,
   "Investing.com": 2,
   "חב\"ד אינפו": 2,
-  "חב״ד און ליין": 1,
-  "شبكة يافا الإخبارية": 1,
-  "GOV.IL": 1,
+  "כלכליסט": 2,
+  "אתר החדשות דבר": 2,
   "אייס": 1,
   "אפוק": 1,
+  "חרדים10": 1,
   "לדעת": 1,
-  "جريدة القدس": 1,
-  "כלכליסט": 1
+  "جريدة القدس": 1
  },
  "per_lean": {
-  "אחר": 205,
-  "שמאל": 170,
-  "מרכז": 102,
-  "ימין": 93
+  "אחר": 207,
+  "שמאל": 175,
+  "מרכז": 97,
+  "ימין": 96
  },
  "leads": [
   {
@@ -137,42 +135,6 @@
    "link": "https://www.mako.co.il/news-world/2026_q4/Article-8f2745ed8c8c2a1034.htm",
    "prominence": 10,
    "rank": 1
-  },
-  {
-   "id": "fb666e1e082a5809",
-   "ts": "2026-12-30T17:05:55.080823+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "איראן: ישראל אחראית להתנקשות החודש במומחה לנשק כימי בטהראן",
-   "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c6c7-d077-adbe-d7e780cc0000",
-   "prominence": 5,
-   "rank": 2
-  },
-  {
-   "id": "1ae468279e2c5c00",
-   "ts": "2026-12-30T17:05:55.080823+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 19,
-   "lean": "left",
-   "title": "פרטים חדשים פרטים חדשים \"איש המפתח בתוכנית\": איראן חשפה את זהות המדען שחוסל בטהראן מאשימים לראשונה את ישראל, וחושפים: \"הנהג\" הוא בעצם בכיר נוסף 15:21 אסף רוזנצוייג, ספיר ליפקין",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-f38f27a1fb6c2a1034.htm",
-   "prominence": 5,
-   "rank": 2
   },
   {
    "id": "b53d8d73052d2b8b",
@@ -281,6 +243,42 @@
    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-31/ty-article/.premium/000001a2-cad2-d304-a5e7-fbf770380000",
    "prominence": 5,
    "rank": 4
+  },
+  {
+   "id": "1d38d21d902f7f3a",
+   "ts": "2026-12-31T12:17:02.856580+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "המתיחות נמשכת המתיחות נמשכת איראן באיום חריף: \"אנחנו מוכנים למלחמה\" בישראל שומרים על דריכות על רקע הדיון שקיים הנשיא טראמפ 10:19 ניר דבורי, ספיר ליפקין",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-e9eb3dd7609c2a1034.htm",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
+   "id": "81630ded42edf15a",
+   "ts": "2026-12-31T20:50:24.576150+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "האיום החריף מאיראן: \"מוכנים למלחמה\"",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-e9eb3dd7609c2a1034.htm",
+   "prominence": 5,
+   "rank": 3
   }
  ],
  "items": [
@@ -1399,6 +1397,24 @@
    "link": "https://www.mako.co.il/news-military/2026_q3/Article-e9c87d19263f0a1027.htm",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "81630ded42edf15a",
+   "ts": "2026-12-31T20:50:24.576150+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "האיום החריף מאיראן: \"מוכנים למלחמה\"",
+   "link": "https://www.mako.co.il/news-military/2026_q4/Article-e9eb3dd7609c2a1034.htm",
+   "prominence": 5,
+   "rank": 3
   },
   {
    "id": "1d38d21d902f7f3a",
@@ -4227,6 +4243,24 @@
    "rank": 7
   },
   {
+   "id": "820619ec23e1e1bd",
+   "ts": "2026-12-31T20:50:24.576150+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "לפני 38 דקות הפדיחה של איראן",
+   "link": "https://www.mako.co.il/news-shorts/2026-m12_w05/shorts-65c5b35d70dc2a1034.htm",
+   "prominence": 1,
+   "rank": 19
+  },
+  {
    "id": "602686b30b63727b",
    "ts": "2026-12-31T12:17:02.856580+03:00",
    "source": "haaretz",
@@ -5647,42 +5681,6 @@
    "link": "https://www.mako.co.il/news-shorts/2026-m11_w02/shorts-9901c60da5bd1a1026.htm",
    "prominence": 1,
    "rank": 18
-  },
-  {
-   "id": "7cc1d5e38f991241",
-   "ts": "2026-11-15T00:23:10.621237+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "לפני 18 דקות בישראל מנסים להפעיל לחץ על האמריקאים לפעול באיראן",
-   "link": "https://www.mako.co.il/news-shorts/2026-m11_w02/shorts-9901c60da5bd1a1026.htm",
-   "prominence": 1,
-   "rank": 16
-  },
-  {
-   "id": "11a7bce05f0fa6a2",
-   "ts": "2026-11-14T13:14:36.203603+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "לפני 38 דקות המצוקה באיראן - אזרחים מוכרים חלקים מגופם כדי לשרוד",
-   "link": "https://www.mako.co.il/news-shorts/2026-m11_w02/shorts-b74b069b555d1a1026.htm",
-   "prominence": 1,
-   "rank": 20
   }
  ]
 }
