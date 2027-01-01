@@ -1,105 +1,66 @@
 {
- "generated": "2027-01-01T02:27:09.933768+03:00",
- "last_24h_total": 582,
+ "generated": "2027-01-01T09:36:58.573437+03:00",
+ "last_24h_total": 590,
  "per_target": {
-  "איראן": 427,
-  "בינה מלאכותית": 155
+  "איראן": 433,
+  "בינה מלאכותית": 157
  },
  "per_source": {
-  "הארץ": 47,
-  "Ynet": 47,
-  "מעריב": 40,
-  "אמס": 29,
-  "היום": 28,
-  "כאן 11": 26,
-  "כיכר השבת": 24,
-  "N12": 23,
-  "TheMarker": 21,
-  "סרוגים": 21,
-  "וואלה": 20,
-  "Tasnim": 19,
-  "גלובס": 15,
-  "ערוץ 7": 15,
-  "רשת 13": 15,
-  "הידברות": 13,
-  "C14": 13,
+  "הארץ": 53,
+  "Ynet": 53,
+  "מעריב": 44,
+  "כאן 11": 29,
+  "אמס": 28,
+  "כיכר השבת": 25,
+  "היום": 23,
+  "סרוגים": 23,
+  "N12": 22,
+  "TheMarker": 20,
+  "וואלה": 19,
+  "ערוץ 7": 17,
+  "גלובס": 16,
+  "C14": 15,
+  "Tasnim": 14,
+  "הידברות": 12,
   "כיפה": 12,
-  "בחדרי חרדים": 12,
-  "ynet": 11,
-  "מקור ראשון": 11,
-  "Vietnam.vn": 10,
-  "i24NEWS": 9,
-  "mako": 8,
+  "רשת 13": 12,
+  "Vietnam.vn": 12,
+  "i24NEWS": 11,
+  "בחדרי חרדים": 11,
+  "ynet": 10,
+  "מקור ראשון": 9,
   "Google News (כל האתרים)": 8,
+  "mako": 8,
+  "Hayadan": 8,
+  "זמן ישראל": 7,
   "המחדש": 7,
-  "ביזפורטל": 7,
   "Israel Defense": 7,
-  "Hayadan": 7,
-  "זמן ישראל": 6,
+  "עמית סגל (טלגרם)": 7,
   "פאנדר": 6,
-  "עמית סגל (טלגרם)": 5,
+  "JDN": 4,
   "אונו News": 4,
+  "כלכליסט": 4,
   "Techtime": 4,
+  "ביזפורטל": 4,
   "OrcaRouter": 4,
   "המכון הישראלי לדמוקרטיה": 4,
-  "103FM": 3,
-  "JDN": 3,
-  "כלכליסט": 3,
-  "אתר החדשות דבר": 3,
-  "חב\"ד אינפו": 2,
+  "אתר החדשות דבר": 4,
   "www.inss.org.il": 2,
-  "חרדים10": 1,
-  "לדעת": 1,
-  "جريدة القدس": 1,
-  "YNET": 1,
-  "Investing.com": 1,
+  "103FM": 2,
+  "חב\"ד אינפו": 1,
   "نورنیوز": 1,
   "אייס": 1,
-  "קול ברמה": 1
+  "קול ברמה": 1,
+  "INSS": 1,
+  "HWzone": 1
  },
  "per_lean": {
-  "אחר": 212,
-  "שמאל": 172,
-  "ימין": 102,
-  "מרכז": 96
+  "אחר": 214,
+  "שמאל": 173,
+  "ימין": 106,
+  "מרכז": 97
  },
  "leads": [
-  {
-   "id": "4712e5f080fd720e",
-   "ts": "2026-12-31T04:39:22.983821+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 18,
-   "lean": "left",
-   "title": "מתחזקת ההערכה שארה\"ב עשויה לתקוף באיראן, כוננות גבוהה בישראל",
-   "link": "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/.highlight/000001a2-c839-d295-a7ef-def95ea50000",
-   "prominence": 10,
-   "rank": 1
-  },
-  {
-   "id": "639d6aa22ea3ca50",
-   "ts": "2026-12-31T04:39:22.983821+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 21,
-   "lean": "left",
-   "title": "דריכות בישראל: טראמפ יכנס הלילה דיון בנושא איראן הנשיא שוקל שוב לחדש את פעולות הלחימה הנרחבות באיראן בימים הקרובים | כל הפרטים ברק רביד |",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-8f2745ed8c8c2a1034.htm",
-   "prominence": 10,
-   "rank": 1
-  },
   {
    "id": "0992a6c9a472f890",
    "ts": "2027-01-01T02:27:03.754233+03:00",
@@ -119,8 +80,8 @@
    "rank": 1
   },
   {
-   "id": "b53d8d73052d2b8b",
-   "ts": "2026-12-31T04:39:22.983821+03:00",
+   "id": "b9c7fc78beb8d2e4",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
    "source": "haaretz",
    "source_display": "הארץ",
    "sub_source": "",
@@ -129,34 +90,16 @@
    "groups": [
     "איראן"
    ],
-   "score": 16,
+   "score": 18,
    "lean": "left",
-   "title": "בין התקיפה בקובה לעימות עם איראן | אסתר סולומון",
-   "link": "https://www.haaretz.co.il/opinions/2026-12-30/ty-article-opinion/.premium/000001a2-c7d3-dc56-a5ef-d7f3f9a50000",
-   "prominence": 5,
-   "rank": 2
+   "title": "בישראל מתרשמים שטראמפ נוטה לתקוף באיראן, ולא יותיר לאיזנקוט ברירות",
+   "link": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/.highlight/000001a2-cdab-dc56-a5ef-dfbbdabd0000",
+   "prominence": 10,
+   "rank": 1
   },
   {
-   "id": "8b19d04b1cb9f53d",
-   "ts": "2026-12-31T04:39:22.983821+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 16,
-   "lean": "left",
-   "title": "מקורות ל CBS: טראמפ יכנס הלילה את הקבינט לדיון על איראן",
-   "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c899-def8-a1aa-ff9b24650000",
-   "prominence": 5,
-   "rank": 3
-  },
-  {
-   "id": "49968a3332b6f528",
-   "ts": "2026-12-31T04:39:22.983821+03:00",
+   "id": "0c13deac5bca4dfe",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
    "source": "n12",
    "source_display": "N12",
    "sub_source": "",
@@ -165,12 +108,12 @@
    "groups": [
     "איראן"
    ],
-   "score": 19,
+   "score": 21,
    "lean": "left",
-   "title": "חשיפה הגוף החדש שיוקם - למקרה של מלחמה עם איראן בין המטרות: סנכרון חמ\"לים ושיפור המוכנות לאירועים רבי נפגעים",
-   "link": "https://www.mako.co.il/news-military/2026_q4/Article-4e7faec4228c2a1034.htm",
-   "prominence": 5,
-   "rank": 2
+   "title": "הדילמה של טראמפ מול איראן וההיערכות בישראל לחידוש האש נשיא ארה\"ב: \"האיראנים לא מתנהגים יפה\" | המומחים מנתחים את מה שמונח על השולחן: \"אתה יודע איך להתחיל, אבל לא איך לסיים\" ברק רביד, ניצן שפירא |",
+   "link": "https://www.mako.co.il/news-military/2027_q1/Article-58a28c5f70fc2a1034.htm",
+   "prominence": 10,
+   "rank": 1
   },
   {
    "id": "602686b30b63727b",
@@ -279,9 +222,81 @@
    "link": "https://www.mako.co.il/news-military/2026_q4/Article-119ad07495dc2a1034.htm",
    "prominence": 5,
    "rank": 4
+  },
+  {
+   "id": "21f898461a91f2c0",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "טראמפ: אין תכנון מיידי, אבל איראן \"לא מתנהגת יפה\"; דיווחים על פיצוצים שנשמעו בבנדר עבאס, באספהאן ובקשם",
+   "link": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cefd-d295-a7ef-defd47210000",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
+   "id": "ce95a60bcbb63d8a",
+   "ts": "2026-12-31T12:17:02.856580+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 14,
+   "lean": "left",
+   "title": "10:22 עראקצ'י: ארה\"ב לא מתנהלת ברצינות במו\"מ, איראן ערוכה למלחמה יותר מאי פעם",
+   "link": "https://www.haaretz.co.il/news/dailynews/2026-12-31/ty-article-live/000001a2-c8fa-dc56-a5ef-dffbb7750000?liveBlogItemId=734921419",
+   "prominence": 3,
+   "rank": 9
+  },
+  {
+   "id": "a661ec11235e721b",
+   "ts": "2026-12-31T12:17:02.856580+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "ai",
+   "target_display": "בינה מלאכותית",
+   "groups": [
+    "טכנולוגיה"
+   ],
+   "score": 12,
+   "lean": "left",
+   "title": "בינה מלאכותית רק במקום השני: זו מילת השנה האקדמיה ללשון העברית פרסמה את המנצחת מתוך מאות הצעות שהתקבלו",
+   "link": "https://www.mako.co.il/news-entertainment/2026_q4/Article-cc4ac1c531bc2a1034.htm",
+   "prominence": 3,
+   "rank": 6
   }
  ],
  "items": [
+  {
+   "id": "0c13deac5bca4dfe",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "הדילמה של טראמפ מול איראן וההיערכות בישראל לחידוש האש נשיא ארה\"ב: \"האיראנים לא מתנהגים יפה\" | המומחים מנתחים את מה שמונח על השולחן: \"אתה יודע איך להתחיל, אבל לא איך לסיים\" ברק רביד, ניצן שפירא |",
+   "link": "https://www.mako.co.il/news-military/2027_q1/Article-58a28c5f70fc2a1034.htm",
+   "prominence": 10,
+   "rank": 1
+  },
   {
    "id": "0992a6c9a472f890",
    "ts": "2027-01-01T02:27:03.754233+03:00",
@@ -2227,6 +2242,24 @@
    "rank": 2
   },
   {
+   "id": "b9c7fc78beb8d2e4",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 18,
+   "lean": "left",
+   "title": "בישראל מתרשמים שטראמפ נוטה לתקוף באיראן, ולא יותיר לאיזנקוט ברירות",
+   "link": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/.highlight/000001a2-cdab-dc56-a5ef-dfbbdabd0000",
+   "prominence": 10,
+   "rank": 1
+  },
+  {
    "id": "4712e5f080fd720e",
    "ts": "2026-12-31T04:39:22.983821+03:00",
    "source": "haaretz",
@@ -2369,6 +2402,24 @@
    "link": "https://www.haaretz.co.il/news/politics/2026-11-03/ty-article/.highlight/000001a1-9ddf-d02e-abe7-dddf0ed60000",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "6d45922bd33dec08",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 17,
+   "lean": "left",
+   "title": "אחרי הסערה: טראמפ חתם על החוק נגד \"הימורי המוות\" הימרו על המלחמה באיראן וגרפו הון - זו הפרצה הגדולה של החוק",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-c4a5cc198dbc2a1034.htm",
+   "prominence": 3,
+   "rank": 7
   },
   {
    "id": "a3393623d3296cde",
@@ -2657,6 +2708,24 @@
    "link": "https://www.mako.co.il/news-world/2026_q4/Article-bf6abe955fe91a1026.htm",
    "prominence": 3,
    "rank": 10
+  },
+  {
+   "id": "21f898461a91f2c0",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "טראמפ: אין תכנון מיידי, אבל איראן \"לא מתנהגת יפה\"; דיווחים על פיצוצים שנשמעו בבנדר עבאס, באספהאן ובקשם",
+   "link": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cefd-d295-a7ef-defd47210000",
+   "prominence": 5,
+   "rank": 2
   },
   {
    "id": "0a78702746c380c4",
@@ -4873,6 +4942,118 @@
    "rank": 2
   },
   {
+   "id": "de22f8c68dfea0a8",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
+   "source": "ynet",
+   "source_display": "ynet",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "left",
+   "title": "טראמפ: \"אין תכנון מיידי\" | צה\"ל דוחף לפעולה באיראן, מול חלון הזדמנויות שנסגר",
+   "link": "https://www.ynet.co.il/news/article/yokra15008654"
+  },
+  {
+   "id": "ca0d2125bb18c73f",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
+   "source": "ynet",
+   "source_display": "ynet",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "left",
+   "title": "מפת הכוחות האמריקניים - והתמונות מהר המכוש: \"איראן מנסה לסכל תקיפה קרקעית\"",
+   "link": "https://www.ynet.co.il/news/article/hj2f3gez7e"
+  },
+  {
+   "id": "f36995147349178f",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "left",
+   "title": "איראן שולפת איום חדש: \"נכניס את קפריסין למעגל האש\"",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-5691d29433cc2a1034.htm"
+  },
+  {
+   "id": "bed73130751975c6",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "left",
+   "title": "הלחץ על איראן פוגע באויב הגדול ביותר של המשטר עודד עילם, בכיר לשעבר במוסד",
+   "link": "https://www.mako.co.il/news-columns/2026_q4/Article-4fa52256a7bc2a1034.htm"
+  },
+  {
+   "id": "94966b20f7b6f645",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
+   "source": "amitsegal",
+   "source_display": "עמית סגל (טלגרם)",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "",
+   "title": "שר החוץ האירני",
+   "link": "https://t.me/amitsegal/69222"
+  },
+  {
+   "id": "6a1a9c3c6b2f8d4b",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
+   "source": "amitsegal",
+   "source_display": "עמית סגל (טלגרם)",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "",
+   "title": "נתניהו לינון מגל: דיברתי במשך חודשים עם טראמפ על החובה להפיל את המשטר האירני. אני חושב ששכנעתי אותו",
+   "link": "https://t.me/amitsegal/69233"
+  },
+  {
+   "id": "3c8bc69bca0ee01a",
+   "ts": "2027-01-01T09:36:52.519520+03:00",
+   "source": "amitsegal",
+   "source_display": "עמית סגל (טלגרם)",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "",
+   "title": "טראמפ הלילה: אין שום דבר מיידי עם איראן אבל היא לא מתנהגת יפה",
+   "link": "https://t.me/amitsegal/69235"
+  },
+  {
    "id": "ca0d2125bb18c73f",
    "ts": "2027-01-01T02:27:03.754233+03:00",
    "source": "ynet",
@@ -5415,182 +5596,6 @@
    "lean": "left",
    "title": "משרידי משטר אסד, דרך הזיקה לאיראן: התעצמות חיזבאללה ואיום הנשק הכימי",
    "link": "https://www.ynet.co.il/news/article/hjjggvbfxe"
-  },
-  {
-   "id": "fe6982af7875fbde",
-   "ts": "2026-12-30T09:01:39.642331+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "עוד תקיפה באיראן תהיה הצלחה מבצעית שתוביל שוב לכישלון",
-   "link": "https://www.ynet.co.il/news/article/sjqgtcwgqx"
-  },
-  {
-   "id": "88da7fdbb5059b3b",
-   "ts": "2026-12-30T09:01:39.642331+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "ההכנות הלקויות, התוכנית הישראלית שלא מומשה | מאחורי הכישלון הצבאי באיראן",
-   "link": "https://www.ynet.co.il/news/article/hk2004sbmqg"
-  },
-  {
-   "id": "540d4188beb7fd30",
-   "ts": "2026-12-30T09:01:39.642331+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "פרסום ראשון טראמפ עוד שוקל לתקוף באיראן, ואנס ייפגש עם ראש המל\"ל",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-48617774622c2a1034.htm"
-  },
-  {
-   "id": "e0a780f14a3da596",
-   "ts": "2026-12-30T02:27:21.459114+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "משרידי משטר אסד, דרך הזיקה לאיראן: התעצמות חיזבאללה ואיום הנשק הכימי",
-   "link": "https://www.ynet.co.il/news/article/hjjggvbfxe"
-  },
-  {
-   "id": "fe6982af7875fbde",
-   "ts": "2026-12-30T02:27:21.459114+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "עוד תקיפה באיראן תהיה הצלחה מבצעית שתוביל שוב לכישלון",
-   "link": "https://www.ynet.co.il/news/article/sjqgtcwgqx"
-  },
-  {
-   "id": "88da7fdbb5059b3b",
-   "ts": "2026-12-30T02:27:21.459114+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "ההכנות הלקויות, התוכנית הישראלית שלא מומשה | מאחורי הכישלון הצבאי באיראן",
-   "link": "https://www.ynet.co.il/news/article/hk2004sbmqg"
-  },
-  {
-   "id": "1744cee339bfea33",
-   "ts": "2026-12-30T02:27:21.459114+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "ראש המל\"ל ייפגש עם ואנס. דיווח: \"טראמפ עדיין שוקל לחדש את הלחימה עם איראן\"",
-   "link": "https://www.ynet.co.il/news/article/b1urclwmxg"
-  },
-  {
-   "id": "540d4188beb7fd30",
-   "ts": "2026-12-30T02:27:21.459114+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "פרסום ראשון טראמפ עוד שוקל לתקוף באיראן, ואנס ייפגש עם ראש המל\"ל",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-48617774622c2a1034.htm"
-  },
-  {
-   "id": "1744cee339bfea33",
-   "ts": "2026-12-29T20:08:30.654974+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "ראש המל\"ל ייפגש עם ואנס. דיווח: \"טראמפ עדיין שוקל לחדש את הלחימה עם איראן\"",
-   "link": "https://www.ynet.co.il/news/article/b1urclwmxg"
-  },
-  {
-   "id": "b608580c90e72d26",
-   "ts": "2026-12-29T20:08:30.654974+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "\"מסר ברור ומרתיע\": עונש כבד לצעיר שהורשע בריגול לאיראן",
-   "link": "https://www.ynet.co.il/news/article/skq1100fwm7g"
-  },
-  {
-   "id": "ea956e141d6c96b0",
-   "ts": "2026-12-29T11:11:12.826198+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "זהו זמן איראן",
-   "link": "https://www.ynet.co.il/news/article/yokra15004869"
   }
  ]
 }
