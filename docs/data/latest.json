@@ -1,104 +1,69 @@
 {
- "generated": "2027-01-02T06:20:41.692185+03:00",
- "last_24h_total": 615,
+ "generated": "2027-01-02T14:19:38.276783+03:00",
+ "last_24h_total": 635,
  "per_target": {
-  "איראן": 459,
-  "בינה מלאכותית": 156
+  "איראן": 483,
+  "בינה מלאכותית": 152
  },
  "per_source": {
-  "הארץ": 70,
-  "מעריב": 60,
-  "Ynet": 58,
-  "כאן 11": 42,
-  "N12": 28,
-  "וואלה": 25,
-  "אמס": 20,
-  "i24NEWS": 19,
-  "ערוץ 7": 18,
-  "היום": 18,
-  "Vietnam.vn": 17,
+  "הארץ": 73,
+  "מעריב": 63,
+  "Ynet": 62,
+  "כאן 11": 45,
+  "N12": 40,
+  "וואלה": 28,
+  "i24NEWS": 20,
+  "היום": 19,
+  "אמס": 17,
   "TheMarker": 16,
-  "סרוגים": 16,
+  "ערוץ 7": 16,
+  "Vietnam.vn": 16,
   "גלובס": 15,
-  "כיכר השבת": 15,
-  "זמן ישראל": 14,
+  "ynet": 14,
+  "Google News (כל האתרים)": 14,
+  "כיכר השבת": 13,
   "מקור ראשון": 12,
-  "Google News (כל האתרים)": 12,
-  "ynet": 10,
-  "Tasnim": 10,
-  "C14": 9,
-  "mako": 9,
-  "עמית סגל (טלגרם)": 9,
-  "Hayadan": 8,
-  "הידברות": 7,
-  "כיפה": 7,
-  "פאנדר": 7,
-  "רשת 13": 6,
+  "זמן ישראל": 12,
+  "Tasnim": 12,
+  "mako": 11,
+  "סרוגים": 10,
+  "Hayadan": 9,
+  "עמית סגל (טלגרם)": 8,
+  "C14": 7,
+  "כלכליסט": 7,
+  "רשת 13": 7,
+  "הידברות": 6,
   "ביזפורטל": 6,
-  "בחדרי חרדים": 5,
-  "Israel Defense": 5,
-  "אתר החדשות דבר": 5,
-  "כלכליסט": 5,
+  "פאנדר": 6,
+  "אייס": 4,
+  "כיפה": 4,
+  "בחדרי חרדים": 4,
+  "אתר החדשות דבר": 4,
+  "מגדילים": 4,
+  "Israel Defense": 4,
   "OrcaRouter": 4,
-  "JDN": 3,
-  "www.inss.org.il": 3,
-  "המחדש": 3,
-  "אייס": 3,
-  "מגדילים": 3,
-  "INSS": 2,
+  "את\"צ": 4,
+  "בנק ישראל": 3,
+  "המחדש": 2,
+  "www.inss.org.il": 2,
+  "JDN": 2,
   "המכון הישראלי לדמוקרטיה": 2,
-  "בנק ישראל": 2,
-  "Techtime": 1,
-  "אונו News": 1,
-  "HWzone": 1,
+  "INSS": 1,
   "ספורט 1": 1,
-  "את\"צ": 1,
   "103FM": 1,
-  "PassportNews": 1
+  "PassportNews": 1,
+  "וואלה ספורט": 1,
+  "חדשות חיפה": 1,
+  "ספונסר": 1,
+  "זו הדרך": 1
  },
  "per_lean": {
-  "אחר": 212,
-  "שמאל": 206,
-  "מרכז": 116,
-  "ימין": 81
+  "שמאל": 234,
+  "אחר": 215,
+  "מרכז": 122,
+  "ימין": 64
  },
  "leads": [
-  {
-   "id": "b9c7fc78beb8d2e4",
-   "ts": "2027-01-01T09:36:52.519520+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 18,
-   "lean": "left",
-   "title": "בישראל מתרשמים שטראמפ נוטה לתקוף באיראן, ולא יותיר לאיזנקוט ברירות",
-   "link": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/.highlight/000001a2-cdab-dc56-a5ef-dfbbdabd0000",
-   "prominence": 10,
-   "rank": 1
-  },
-  {
-   "id": "0c13deac5bca4dfe",
-   "ts": "2027-01-01T09:36:52.519520+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 21,
-   "lean": "left",
-   "title": "הדילמה של טראמפ מול איראן וההיערכות בישראל לחידוש האש נשיא ארה\"ב: \"האיראנים לא מתנהגים יפה\" | המומחים מנתחים את מה שמונח על השולחן: \"אתה יודע איך להתחיל, אבל לא איך לסיים\" ברק רביד, ניצן שפירא |",
-   "link": "https://www.mako.co.il/news-military/2027_q1/Article-58a28c5f70fc2a1034.htm",
-   "prominence": 10,
-   "rank": 1
-  },
   {
    "id": "c89cabb6ea9c08b8",
    "ts": "2027-01-01T18:45:05.748148+03:00",
@@ -154,22 +119,22 @@
    "rank": 1
   },
   {
-   "id": "21f898461a91f2c0",
-   "ts": "2027-01-01T09:36:52.519520+03:00",
-   "source": "haaretz",
-   "source_display": "הארץ",
+   "id": "037017ae12f58477",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
    "sub_source": "",
    "target": "iran",
    "target_display": "איראן",
    "groups": [
     "איראן"
    ],
-   "score": 16,
+   "score": 21,
    "lean": "left",
-   "title": "טראמפ: אין תכנון מיידי, אבל איראן \"לא מתנהגת יפה\"; דיווחים על פיצוצים שנשמעו בבנדר עבאס, באספהאן ובקשם",
-   "link": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cefd-d295-a7ef-defd47210000",
-   "prominence": 5,
-   "rank": 2
+   "title": "LIVE צה\"ל הודיע: תקפנו את אתר העשרת האורניום בנתנז נזק קל מהשיגורים מאיראן לאזור המרכז, פצועים משברי יירוט בירושלים במטח מוקדם יותר כתבי N12 |",
+   "link": "https://www.mako.co.il/news-military/Israel_iran_war/liveblog-cbac3132544d2a1034.htm",
+   "prominence": 10,
+   "rank": 1
   },
   {
    "id": "6304b2e1a350aef7",
@@ -278,9 +243,63 @@
    "link": "https://www.mako.co.il/news-world/2027_q1/Article-af12221efc3d2a1034.htm",
    "prominence": 5,
    "rank": 5
+  },
+  {
+   "id": "236355070101fe21",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "מתמגנים בתל אביב פעולות חילוץ במשהד המתחם הממוגן באיכילוב בשמי הצפון פיצוץ ליד נמל תעופה בטהראן מקלט בגבעתיים מקלט בתל אביב פינוי ילד בצפון מערב איראן ילדות בממ\"ד במושב הבונים מקלט בתל אביב עשן במשהאד נושאת המטוסים רוזוולט זירת התקיפה במשהד",
+   "link": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article-live/000001a2-d4f9-de77-a7e7-f6f9328d0000",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
+   "id": "3bd942063ba28fb2",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "דיווח: שר המדע לשעבר של איראן נהרג בתקיפה",
+   "link": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article-live/000001a2-d4f9-de77-a7e7-f6f9328d0000?liveBlogItemId=404740072",
+   "prominence": 5,
+   "rank": 4
   }
  ],
  "items": [
+  {
+   "id": "037017ae12f58477",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 21,
+   "lean": "left",
+   "title": "LIVE צה\"ל הודיע: תקפנו את אתר העשרת האורניום בנתנז נזק קל מהשיגורים מאיראן לאזור המרכז, פצועים משברי יירוט בירושלים במטח מוקדם יותר כתבי N12 |",
+   "link": "https://www.mako.co.il/news-military/Israel_iran_war/liveblog-cbac3132544d2a1034.htm",
+   "prominence": 10,
+   "rank": 1
+  },
   {
    "id": "d8c4828b3795e843",
    "ts": "2027-01-02T06:20:33.748570+03:00",
@@ -1072,6 +1091,60 @@
    "link": "https://www.mako.co.il/news-military/2026_q4/Article-b16ea88113391a1027.htm",
    "prominence": 10,
    "rank": 1
+  },
+  {
+   "id": "f5511446190a12f6",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "הסוד ממאר-א-לאגו: כך הוחלט לתקוף באיראן",
+   "link": "https://www.mako.co.il/news-military/2027_q1/Article-cae9661c645d2a1034.htm",
+   "prominence": 5,
+   "rank": 3
+  },
+  {
+   "id": "cb592a35284c565a",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "מקורות בישראל: המנהיג העליון של איראן חוסל מנגד: שר החוץ האיראני טוען בעדכון למנהיגים שמוג'תבא ח'אמנאי שרד",
+   "link": "https://www.mako.co.il/news-world/2027_q1/Article-677734e7206d2a1034.htm",
+   "prominence": 5,
+   "rank": 4
+  },
+  {
+   "id": "9ea42954f2c0307f",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 19,
+   "lean": "left",
+   "title": "מהגדולים בתולדות המדינה: מטס \"פרא\" שפתח את המלחמה מאות מטוסים בשמי איראן: יותר מ-200 כלי טיס ישראליים, מלבד הכוחות האמריקניים",
+   "link": "https://www.mako.co.il/news-military/2027_q1/Article-820abe513a5d2a1034.htm",
+   "prominence": 5,
+   "rank": 5
   },
   {
    "id": "cc2eb2a95c71aa8b",
@@ -2514,6 +2587,24 @@
    "rank": 1
   },
   {
+   "id": "83d7f3e54bf82cc9",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 17,
+   "lean": "left",
+   "title": "לפני 8 דקות ראשוני: צה\"ל מבצע כעת תקיפה נרחבת באתר העשרת האורניום הגדול ביותר באיראן במרחב נטנז",
+   "link": "https://www.mako.co.il/news-shorts/2027-m01_w01/shorts-34b4ce09f06d2a1034.htm",
+   "prominence": 3,
+   "rank": 9
+  },
+  {
    "id": "3f540c9dbafda4de",
    "ts": "2027-01-02T06:20:33.748570+03:00",
    "source": "n12",
@@ -2872,6 +2963,96 @@
    "link": "https://www.mako.co.il/news-world/2026_q4/Article-bf6abe955fe91a1026.htm",
    "prominence": 3,
    "rank": 10
+  },
+  {
+   "id": "236355070101fe21",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "מתמגנים בתל אביב פעולות חילוץ במשהד המתחם הממוגן באיכילוב בשמי הצפון פיצוץ ליד נמל תעופה בטהראן מקלט בגבעתיים מקלט בתל אביב פינוי ילד בצפון מערב איראן ילדות בממ\"ד במושב הבונים מקלט בתל אביב עשן במשהאד נושאת המטוסים רוזוולט זירת התקיפה במשהד",
+   "link": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article-live/000001a2-d4f9-de77-a7e7-f6f9328d0000",
+   "prominence": 5,
+   "rank": 2
+  },
+  {
+   "id": "3bd942063ba28fb2",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "haaretz",
+   "source_display": "הארץ",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "דיווח: שר המדע לשעבר של איראן נהרג בתקיפה",
+   "link": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article-live/000001a2-d4f9-de77-a7e7-f6f9328d0000?liveBlogItemId=404740072",
+   "prominence": 5,
+   "rank": 4
+  },
+  {
+   "id": "0783ebcc5da9ec87",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "לפני 50 דקות סוריה מגנה את התקיפות של איראן נגד \"מדינות שכנות\"",
+   "link": "https://www.mako.co.il/news-shorts/2027-m01_w01/shorts-4c362161be5d2a1034.htm",
+   "prominence": 1,
+   "rank": 12
+  },
+  {
+   "id": "54f13145438b16f6",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "לפני 51 דקות תיעוד נדיר מהעיניים של הטיל: חיל האוויר סיכל חוליית שיגור והשמיד משגר במערב איראן",
+   "link": "https://www.mako.co.il/news-shorts/2027-m01_w01/shorts-f2e22161be5d2a1034.htm",
+   "prominence": 1,
+   "rank": 13
+  },
+  {
+   "id": "addc9c2187d68b6c",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 16,
+   "lean": "left",
+   "title": "החומר הכימי שטראמפ הזהיר ממנו: \"איראן תפזר על אוכלוסייה\"",
+   "link": "https://www.mako.co.il/news-military/2027_q1/Article-43465ce9225d2a1034.htm",
+   "prominence": 1,
+   "rank": 17
   },
   {
    "id": "37568f27f0e43d86",
@@ -5232,8 +5413,40 @@
    "rank": 2
   },
   {
+   "id": "d33c1c5628bd9bba",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "ynet",
+   "source_display": "ynet",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "left",
+   "title": "גורם ישראלי: \"המבצע לחיסול מוג'תבא הצליח\". באיראן טוענים מנגד: הוא שרד",
+   "link": "https://www.ynet.co.il/news/article/ryhi8numqg"
+  },
+  {
+   "id": "7a619ee475ec8fa3",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "ynet",
+   "source_display": "ynet",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "left",
+   "title": "כטב\"מים משוטטים צדים אתרי שיגור | מפת התקיפות באיראן",
+   "link": "https://www.ynet.co.il/news/article/bkuusmigqg"
+  },
+  {
    "id": "0ff6141e4ca616f0",
-   "ts": "2027-01-02T06:20:33.748570+03:00",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
    "source": "ynet",
    "source_display": "ynet",
    "sub_source": "",
@@ -5249,7 +5462,7 @@
   },
   {
    "id": "6d3e2a78e08b58b7",
-   "ts": "2027-01-02T06:20:33.748570+03:00",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
    "source": "ynet",
    "source_display": "ynet",
    "sub_source": "",
@@ -5265,7 +5478,7 @@
   },
   {
    "id": "1633b237861e16c4",
-   "ts": "2027-01-02T06:20:33.748570+03:00",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
    "source": "ynet",
    "source_display": "ynet",
    "sub_source": "",
@@ -5281,7 +5494,7 @@
   },
   {
    "id": "5c39f2d5c882ab6d",
-   "ts": "2027-01-02T06:20:33.748570+03:00",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
    "source": "ynet",
    "source_display": "ynet",
    "sub_source": "",
@@ -5296,8 +5509,8 @@
    "link": "https://www.ynet.co.il/news/article/ry3gmdbzxe"
   },
   {
-   "id": "51690374c1865a70",
-   "ts": "2027-01-02T06:20:33.748570+03:00",
+   "id": "df83a1fd5c9c6149",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
    "source": "n12",
    "source_display": "N12",
    "sub_source": "",
@@ -5308,12 +5521,60 @@
    ],
    "score": 15,
    "lean": "left",
-   "title": "\"זה מדע בדיוני\": הפצצה שצדה את הנשק החמקמק של איראן ציד המשגרים הנעלמים וההימור הגדול לפני התקיפות מהאוויר",
+   "title": "בעולם כך סיקרו בעולם את התקיפה באיראן",
+   "link": "https://www.mako.co.il/news-shorts/2027-m01_w01/shorts-21de0ad1ca4d2a1034.htm"
+  },
+  {
+   "id": "353934fa45943e90",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "left",
+   "title": "\"מדע בדיוני\": הפצצה שתועדה על המטוסים בדרך לאיראן ציד המשגרים הנעלמים וההימור הגדול לפני התקיפות מהאוויר",
    "link": "https://www.mako.co.il/news-n12_magazine/eb54fba84b900a10/Article-0cbda187b2db2a1033.htm"
   },
   {
+   "id": "54db7ac4fcf8cf3c",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "left",
+   "title": "טראמפ על המבצע המשותף באיראן: יימשך זמן רב, ככל שיידר",
+   "link": "https://www.mako.co.il/news-world/2027_q1/Article-c69e8c92493d2a1034.htm"
+  },
+  {
+   "id": "e5d5e0eaba77cfbf",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "left",
+   "title": "שתי השאלות שיכריעו את תוצאות הסבב מול איראן ראש אמ\"ן לשעבר תמיר הימן",
+   "link": "https://www.mako.co.il/news-columns/2027_q1/Article-335045cfbb5d2a1034.htm"
+  },
+  {
    "id": "bed73130751975c6",
-   "ts": "2027-01-02T06:20:33.748570+03:00",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
    "source": "n12",
    "source_display": "N12",
    "sub_source": "",
@@ -5328,8 +5589,8 @@
    "link": "https://www.mako.co.il/news-columns/2026_q4/Article-4fa52256a7bc2a1034.htm"
   },
   {
-   "id": "6b5cb7e8596da386",
-   "ts": "2027-01-02T06:20:33.748570+03:00",
+   "id": "a1d0d01b4a9101e6",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
    "source": "n12",
    "source_display": "N12",
    "sub_source": "",
@@ -5340,12 +5601,44 @@
    ],
    "score": 15,
    "lean": "left",
-   "title": "בלעדי | הדריכות באיראן לקראת חידוש המלחמה",
-   "link": "https://www.mako.co.il/news-world/2027_q1/Article-fac6d9e4012d2a1034.htm"
+   "title": "דיווח: איראן שיגרה 3 טילים לעבר קפריסין, אחד מהם יורט",
+   "link": "https://www.mako.co.il/news-world/2027_q1/Article-a05bf381925d2a1034.htm"
+  },
+  {
+   "id": "217cb3630810a719",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "left",
+   "title": "זה הר המכוש שהותקף לפי דיווחים באיראן",
+   "link": "https://www.mako.co.il/news-world/2027_q1/Article-ba4d4425704d2a1034.htm"
+  },
+  {
+   "id": "23b6ec80346daf6b",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
+   "source": "n12",
+   "source_display": "N12",
+   "sub_source": "",
+   "target": "iran",
+   "target_display": "איראן",
+   "groups": [
+    "איראן"
+   ],
+   "score": 15,
+   "lean": "left",
+   "title": "המבצע באיראן: אירועי תרבות רבים בוטלו ברחבי הארץ",
+   "link": "https://www.mako.co.il/news-entertainment/2027_q1/Article-815895ac2e5d2a1034.htm"
   },
   {
    "id": "6a1a9c3c6b2f8d4b",
-   "ts": "2027-01-02T06:20:33.748570+03:00",
+   "ts": "2027-01-02T14:19:32.346868+03:00",
    "source": "amitsegal",
    "source_display": "עמית סגל (טלגרם)",
    "sub_source": "",
@@ -5358,278 +5651,6 @@
    "lean": "",
    "title": "נתניהו לינון מגל: דיברתי במשך חודשים עם טראמפ על החובה להפיל את המשטר האירני. אני חושב ששכנעתי אותו",
    "link": "https://t.me/amitsegal/69233"
-  },
-  {
-   "id": "3c8bc69bca0ee01a",
-   "ts": "2027-01-02T06:20:33.748570+03:00",
-   "source": "amitsegal",
-   "source_display": "עמית סגל (טלגרם)",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "",
-   "title": "טראמפ הלילה: אין שום דבר מיידי עם איראן אבל היא לא מתנהגת יפה",
-   "link": "https://t.me/amitsegal/69235"
-  },
-  {
-   "id": "5c39f2d5c882ab6d",
-   "ts": "2027-01-02T01:10:00.158631+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "בכיר ביטחוני: אין לנו שום שיקול דעת לגבי יציאה למלחמה; דיפלומטים בריטים פונו מאיראן",
-   "link": "https://www.ynet.co.il/news/article/ry3gmdbzxe"
-  },
-  {
-   "id": "7ecef7e915e2360b",
-   "ts": "2027-01-02T01:10:00.158631+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "בין טראמפ לקונגרס הדמוקרטי: הדילמה של איזנקוט לקראת תקיפה אפשרית באיראן",
-   "link": "https://www.ynet.co.il/news/article/sjc2jrngmx"
-  },
-  {
-   "id": "67ba81bc553d7f2b",
-   "ts": "2027-01-02T01:10:00.158631+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "לפני 47 דקות רגע לפני ההכרעה? המתיחות מול איראן מגיעה לשיא",
-   "link": "https://www.mako.co.il/news-shorts/2027-m01_w01/shorts-ccd92787ff2d2a1034.htm"
-  },
-  {
-   "id": "bed73130751975c6",
-   "ts": "2027-01-02T01:10:00.158631+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "הלחץ על איראן פוגע באויב הגדול ביותר של המשטר עודד עילם, בכיר לשעבר במוסד",
-   "link": "https://www.mako.co.il/news-columns/2026_q4/Article-4fa52256a7bc2a1034.htm"
-  },
-  {
-   "id": "6a1a9c3c6b2f8d4b",
-   "ts": "2027-01-02T01:10:00.158631+03:00",
-   "source": "amitsegal",
-   "source_display": "עמית סגל (טלגרם)",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "",
-   "title": "נתניהו לינון מגל: דיברתי במשך חודשים עם טראמפ על החובה להפיל את המשטר האירני. אני חושב ששכנעתי אותו",
-   "link": "https://t.me/amitsegal/69233"
-  },
-  {
-   "id": "3c8bc69bca0ee01a",
-   "ts": "2027-01-02T01:10:00.158631+03:00",
-   "source": "amitsegal",
-   "source_display": "עמית סגל (טלגרם)",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "",
-   "title": "טראמפ הלילה: אין שום דבר מיידי עם איראן אבל היא לא מתנהגת יפה",
-   "link": "https://t.me/amitsegal/69235"
-  },
-  {
-   "id": "7ecef7e915e2360b",
-   "ts": "2027-01-01T18:45:05.748148+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "בין טראמפ לקונגרס הדמוקרטי: הדילמה של איזנקוט לקראת תקיפה אפשרית באיראן",
-   "link": "https://www.ynet.co.il/news/article/sjc2jrngmx"
-  },
-  {
-   "id": "de22f8c68dfea0a8",
-   "ts": "2027-01-01T18:45:05.748148+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "טראמפ: \"אין תכנון מיידי\" | צה\"ל דוחף לפעולה באיראן, מול חלון הזדמנויות שנסגר",
-   "link": "https://www.ynet.co.il/news/article/yokra15008654"
-  },
-  {
-   "id": "ea164a034bb60dfd",
-   "ts": "2027-01-01T18:45:05.748148+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "לפני 45 דקות טראמפ על הפיצוצים באיראן והאפשרות לתקיפה ישראלית: \"עוד תשמעו על זה\"",
-   "link": "https://www.mako.co.il/news-shorts/2027-m01_w01/shorts-046d1cf02a1d2a1034.htm"
-  },
-  {
-   "id": "bed73130751975c6",
-   "ts": "2027-01-01T18:45:05.748148+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "הלחץ על איראן פוגע באויב הגדול ביותר של המשטר עודד עילם, בכיר לשעבר במוסד",
-   "link": "https://www.mako.co.il/news-columns/2026_q4/Article-4fa52256a7bc2a1034.htm"
-  },
-  {
-   "id": "6a1a9c3c6b2f8d4b",
-   "ts": "2027-01-01T18:45:05.748148+03:00",
-   "source": "amitsegal",
-   "source_display": "עמית סגל (טלגרם)",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "",
-   "title": "נתניהו לינון מגל: דיברתי במשך חודשים עם טראמפ על החובה להפיל את המשטר האירני. אני חושב ששכנעתי אותו",
-   "link": "https://t.me/amitsegal/69233"
-  },
-  {
-   "id": "3c8bc69bca0ee01a",
-   "ts": "2027-01-01T18:45:05.748148+03:00",
-   "source": "amitsegal",
-   "source_display": "עמית סגל (טלגרם)",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "",
-   "title": "טראמפ הלילה: אין שום דבר מיידי עם איראן אבל היא לא מתנהגת יפה",
-   "link": "https://t.me/amitsegal/69235"
-  },
-  {
-   "id": "de22f8c68dfea0a8",
-   "ts": "2027-01-01T09:36:52.519520+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "טראמפ: \"אין תכנון מיידי\" | צה\"ל דוחף לפעולה באיראן, מול חלון הזדמנויות שנסגר",
-   "link": "https://www.ynet.co.il/news/article/yokra15008654"
-  },
-  {
-   "id": "ca0d2125bb18c73f",
-   "ts": "2027-01-01T09:36:52.519520+03:00",
-   "source": "ynet",
-   "source_display": "ynet",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "מפת הכוחות האמריקניים - והתמונות מהר המכוש: \"איראן מנסה לסכל תקיפה קרקעית\"",
-   "link": "https://www.ynet.co.il/news/article/hj2f3gez7e"
-  },
-  {
-   "id": "f36995147349178f",
-   "ts": "2027-01-01T09:36:52.519520+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "איראן שולפת איום חדש: \"נכניס את קפריסין למעגל האש\"",
-   "link": "https://www.mako.co.il/news-world/2026_q4/Article-5691d29433cc2a1034.htm"
-  },
-  {
-   "id": "bed73130751975c6",
-   "ts": "2027-01-01T09:36:52.519520+03:00",
-   "source": "n12",
-   "source_display": "N12",
-   "sub_source": "",
-   "target": "iran",
-   "target_display": "איראן",
-   "groups": [
-    "איראן"
-   ],
-   "score": 15,
-   "lean": "left",
-   "title": "הלחץ על איראן פוגע באויב הגדול ביותר של המשטר עודד עילם, בכיר לשעבר במוסד",
-   "link": "https://www.mako.co.il/news-columns/2026_q4/Article-4fa52256a7bc2a1034.htm"
   }
  ]
 }
